@@ -267,16 +267,16 @@ See every model and what it built at [vibefather.ai/models](https://vibefather.a
 
 ## MCP server
 
-`https://mcp.vibefather.ai` is a stateless remote MCP server over Streamable HTTP. It's free and needs no API key. Connecting it also gives the model the same instructions as the skill, so it knows how to pick, ask and build. The registry descriptor is [`server.json`](server.json).
+`https://mcp.vibefather.ai` is a stateless remote MCP server over Streamable HTTP. Free templates work with no API key; any signed-in user can optionally pass a personal Bearer token from [vibefather.ai/account](https://vibefather.ai/account?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=mcp) (`Authorization: Bearer vf_live_...` or `?token=...`) for dedicated rate limits and access to unlocked templates (Pro members unlock all Pro prompts and `get_source`). Connecting also gives the model the same instructions as the skill, so it knows how to pick, ask and build. The registry descriptor is [`server.json`](server.json).
 
 | Tool | What it does |
 |---|---|
 | `search_templates` | Search templates by words and tag slugs (`landing-page`, `dark`, `threejs`, `restaurant`…). Returns slug, title, one line, tags, stack and the page link. |
 | `get_template` | Details for one template: description, stack, tags, credits, every live demo with the model that built it, and a preview image. |
-| `get_prompt` | The complete `prompt.md`. Follow it exactly and replace the `[VARIABLES]`. Pro templates return the brief, stack and variables. |
+| `get_prompt` | The complete `prompt.md`. Follow it exactly and replace the `[VARIABLES]`. Pro templates return the brief, stack and variables unless authenticated with Pro or an unlocked template. |
 | `get_design_md` | The template's `DESIGN.md`, to apply its look to an existing project. |
 | `list_tags` | All tags grouped by facet (type, use case, role, style, effect, stack, industry) with counts. |
-| `get_source` | How to get the engineered source code of a demo (VibeFather Pro). |
+| `get_source` | Returns a 5-minute download URL for the runnable Build Kit source zip when authenticated with a personal API token (Pro or unlocked template). |
 
 | Prompt | What it does |
 |---|---|
@@ -318,6 +318,10 @@ npx vibefather add <slug>                             # writes vibefather/<slug>
 npx vibefather add <slug> --design-only               # just the design system
 npx vibefather add <slug> --dir ./design              # choose the folder
 npx vibefather open <slug>                            # open the live demo page
+npx vibefather login <vf_live_token>                  # optional: personal API token from vibefather.ai/account
+npx vibefather whoami                                 # check signed-in account and plan status
+npx vibefather source <slug>                          # download runnable Build Kit zip (Pro or unlocked)
+npx vibefather logout                                 # remove the saved token
 npx vibefather skill [--project]                      # install the Agent Skill
 npx vibefather mcp                                    # print MCP setup for every tool
 ```
@@ -326,7 +330,7 @@ Then tell your agent: *"Build this site following vibefather/&lt;slug&gt;/prompt
 
 ## REST API and plain-text prompts
 
-Everything is public, read-only and needs no key.
+Public, read-only and free to start without a key. Pass an optional `Authorization: Bearer <vf_live_token>` header from [vibefather.ai/account](https://vibefather.ai/account?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=api) for dedicated per-account rate limits and unlocked/Pro access.
 
 ```bash
 curl -s "https://vibefather.ai/api/v1/templates?q=portfolio&tags=dark&limit=5"   # search (JSON)

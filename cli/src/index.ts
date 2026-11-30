@@ -1,13 +1,14 @@
 #!/usr/bin/env node
-// VibeFather CLI: find website templates and drop their prompt.md + DESIGN.md into your project.
+// VibeFather CLI: find website templates, pull prompt.md + DESIGN.md, and download Pro Build Kits.
 // Zero dependencies: only Node's built-in fetch, fs and child_process.
-import { mkdir, writeFile } from "node:fs/promises";
+import { spawn } from "node:child_process";
+import { chmod, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { homedir } from "node:os";
 import path from "node:path";
-import { spawn } from "node:child_process";
 
 const API = (process.env.VIBEFATHER_API_URL ?? "https://vibefather.ai").replace(/\/$/, "");
 const MCP_URL = process.env.VIBEFATHER_MCP_URL ?? "https://mcp.vibefather.ai";
+const TOKEN_FILE = path.join(homedir(), ".config", "vibefather", "token");
 const [cmd, ...rest] = process.argv.slice(2);
 
 const flags = new Map<string, string | true>();
@@ -26,25 +27,64 @@ for (let i = 0; i < rest.length; i++) {
 const dim = (s: string) => (process.stdout.isTTY ? `\x1b[2m${s}\x1b[0m` : s);
 const bold = (s: string) => (process.stdout.isTTY ? `\x1b[1m${s}\x1b[0m` : s);
 
-async function getJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { headers: { "user-agent": "vibefather-cli" } });
+async function readToken(): Promise<string | null> {
+  const envTok = process.env.VIBEFATHER_TOKEN?.trim();
+  if (envTok) return envTok;
+  try {
+    const saved = (await readFile(TOKEN_FILE, "utf8")).trim();
+    return saved || null;
+  } catch {
+    return null;
+  }
+}
+
+function authHeaders(token: string | null): Record<string, string> {
+  return {
+    "user-agent": "vibefather-cli",
+    ...(token ? { authorization: `Bearer ${token}` } : {}),
+  };
+}
+
+async function getJson<T>(url: string, token: string | null = null): Promise<T> {
+  const res = await fetch(url, { headers: authHeaders(token) });
   if (res.status === 404) throw new Error("Template not found. Try: npx vibefather search <query>");
-  if (!res.ok) throw new Error(`Request failed: ${res.status}`);
+  if (!res.ok) {
+    const data = (await res.json().catch(() => null)) as { message?: string } | null;
+    throw new Error(data?.message ?? `Request failed: ${res.status}`);
+  }
   return (await res.json()) as T;
 }
 
-async function getText(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { "user-agent": "vibefather-cli" } });
+async function getText(url: string, token: string | null = null): Promise<{ text: string; access: string | null }> {
+  const res = await fetch(url, { headers: authHeaders(token) });
   if (res.status === 404) throw new Error("Template not found. Try: npx vibefather search <query>");
-  if (!res.ok) throw new Error(`Request failed: ${res.status}`);
-  return res.text();
+  if (!res.ok) {
+    const body = (await res.text().catch(() => "")).trim();
+    throw new Error(body || `Request failed: ${res.status}`);
+  }
+  return { text: await res.text(), access: res.headers.get("x-vibefather-access") };
 }
 
 type Item = { slug: string; title?: string; name: string; descriptor: string; tagline: string; stack: string; url: string };
+type WhoAmI = {
+  email: string;
+  name: string;
+  pro: boolean;
+  plan: string;
+  downloadsLeft: number;
+  dailyLimit: number;
+  cycleLimit: number | null;
+  usedCycle: number;
+  unlimited: boolean;
+};
 
 async function search() {
   const q = args.join(" ");
-  const { templates } = await getJson<{ templates: Item[] }>(`${API}/api/v1/templates?limit=20${q ? `&q=${encodeURIComponent(q)}` : ""}`);
+  const token = await readToken();
+  const { templates } = await getJson<{ templates: Item[] }>(
+    `${API}/api/v1/templates?limit=20${q ? `&q=${encodeURIComponent(q)}` : ""}`,
+    token,
+  );
   if (!templates.length) return console.log("No templates matched.");
   for (const t of templates) {
     console.log(`${bold(t.slug.padEnd(28))} ${t.title ?? `${t.name} — ${t.descriptor}`}`);
@@ -58,16 +98,21 @@ async function add() {
   if (!slug) throw new Error("Usage: npx vibefather add <slug> [--dir <path>] [--design-only]");
   const dir = path.resolve(String(flags.get("dir") ?? path.join("vibefather", slug)));
   const designOnly = flags.has("design-only");
-  const [meta, design, prompt] = await Promise.all([
-    getJson<{ title?: string; name: string; descriptor: string; demo: string | null; links: { page: string } }>(`${API}/api/v1/templates/${encodeURIComponent(slug)}`),
-    getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/design`),
-    designOnly ? Promise.resolve("") : getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/prompt?via=cli`),
+  const token = await readToken();
+  const [meta, designRes, promptRes] = await Promise.all([
+    getJson<{ title?: string; name: string; descriptor: string; demo: string | null; links: { page: string } }>(
+      `${API}/api/v1/templates/${encodeURIComponent(slug)}`,
+      token,
+    ),
+    getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/design`, token),
+    designOnly ? Promise.resolve({ text: "", access: null }) : getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/prompt?via=cli`, token),
   ]);
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, "DESIGN.md"), design);
-  if (!designOnly) await writeFile(path.join(dir, "prompt.md"), prompt);
+  await writeFile(path.join(dir, "DESIGN.md"), designRes.text);
+  if (!designOnly) await writeFile(path.join(dir, "prompt.md"), promptRes.text);
   const rel = path.relative(process.cwd(), dir) || ".";
-  console.log(bold(meta.title ?? `${meta.name} — ${meta.descriptor}`));
+  const badge = promptRes.access === "pro" ? dim("  [Pro unlocked]") : promptRes.access === "unlocked" ? dim("  [Unlocked]") : "";
+  console.log(bold(meta.title ?? `${meta.name} — ${meta.descriptor}`) + badge);
   console.log(`  ${designOnly ? "" : `${rel}/prompt.md\n  `}${rel}/DESIGN.md`);
   console.log(`  live demo: ${meta.demo ?? meta.links.page}`);
   console.log(
@@ -75,6 +120,29 @@ async function add() {
       ? `\nNext: ask your agent "Apply the design system in ${rel}/DESIGN.md to this project."`
       : `\nNext: ask your agent "Build this site following ${rel}/prompt.md. Replace the [VARIABLES] with my details."`,
   );
+}
+
+async function source() {
+  const slug = args[0];
+  if (!slug) throw new Error("Usage: npx vibefather source <slug> [--out <file.zip>] [--example <id>]");
+  const token = await readToken();
+  if (!token) {
+    throw new Error(
+      `Sign in with a personal API token first (Pro membership or a template you've unlocked):\n  1. Create a token at ${API}/account\n  2. Run: npx vibefather login <token>`,
+    );
+  }
+  const example = flags.get("example");
+  const query = typeof example === "string" ? `?example=${encodeURIComponent(example)}` : "";
+  const info = await getJson<{ url: string; filename: string; license?: string }>(`${API}/api/v1/templates/${encodeURIComponent(slug)}/source${query}`, token);
+  const outPath = path.resolve(String(flags.get("out") ?? info.filename ?? `${slug}.zip`));
+  const zipRes = await fetch(info.url);
+  if (!zipRes.ok) throw new Error(`Failed to download Build Kit zip: ${zipRes.status}`);
+  const buf = Buffer.from(await zipRes.arrayBuffer());
+  await mkdir(path.dirname(outPath), { recursive: true });
+  await writeFile(outPath, buf);
+  const rel = path.relative(process.cwd(), outPath) || outPath;
+  console.log(`${bold("Downloaded")} ${rel} ${dim(`(${Math.round(buf.length / 1024)} KB)`)}`);
+  if (info.license === "pro") console.log(dim("License: VibeFather Pro Commercial License"));
 }
 
 async function open() {
@@ -90,7 +158,7 @@ async function open() {
 async function skill() {
   const project = flags.has("project");
   const root = project ? process.cwd() : homedir();
-  const md = await getText(`${API}/.well-known/agent-skills/vibefather/SKILL.md`);
+  const { text: md } = await getText(`${API}/.well-known/agent-skills/vibefather/SKILL.md`);
   const targets = [path.join(root, ".agents", "skills", "vibefather"), path.join(root, ".claude", "skills", "vibefather")];
   for (const dir of targets) {
     await mkdir(dir, { recursive: true });
@@ -104,10 +172,11 @@ async function skill() {
 
 function mcp() {
   const json = (o: unknown) => JSON.stringify(o, null, 2);
-  console.log(`${bold("VibeFather MCP server")}  ${MCP_URL}  ${dim("(no API key needed)")}
+  console.log(`${bold("VibeFather MCP server")}  ${MCP_URL}  ${dim("(no API key needed for free templates)")}
 
 ${bold("Claude Code")}
   claude mcp add --transport http vibefather ${MCP_URL}
+  ${dim(`# Pro members: add --header "Authorization: Bearer <your-vf_live-token>"`)}
 
 ${bold("Codex")}
   codex mcp add vibefather --url ${MCP_URL}
@@ -127,29 +196,77 @@ ${json({ mcpServers: { vibefather: { serverUrl: MCP_URL } } })}
 ${bold("Claude.ai / ChatGPT")}
   Settings → Connectors → Add custom connector → ${MCP_URL}
 
+${dim(`Sign in at ${API}/account to create a personal API token (dedicated rate limits & unlocked templates; Pro unlocks all Pro prompts and get_source). Pass via Authorization: Bearer <token> or ?token=<token>.`)}
 One-click buttons for each tool: ${API}/ai`);
 }
 
-function login() {
-  // Browser sign-in from the CLI is not available yet; Pro prompts are on the website.
-  console.log(`Log in at ${API}/login. Pro prompts and source code are on each template page for Pro members: ${API}/pricing`);
-  console.log(dim("Signing in from the CLI is coming soon."));
+async function login() {
+  const raw = args[0]?.trim();
+  if (!raw) {
+    console.log(`${bold("Sign in to VibeFather CLI")}
+  1. Open ${API}/account and create a personal API token (starts with vf_live_).
+  2. Run: npx vibefather login <token>
+
+${dim("Free accounts get dedicated rate limits and access to unlocked templates; Pro unlocks every Pro prompt and Build Kit zip.")}
+${dim("You can also pass VIBEFATHER_TOKEN=... in your environment.")}`);
+    return;
+  }
+  const me = await getJson<WhoAmI>(`${API}/api/v1/whoami`, raw);
+  await mkdir(path.dirname(TOKEN_FILE), { recursive: true });
+  await writeFile(TOKEN_FILE, `${raw}\n`, { mode: 0o600 });
+  await chmod(TOKEN_FILE, 0o600).catch(() => undefined);
+  console.log(`${bold("Signed in")} as ${me.email} ${dim(`(${me.plan})`)}`);
+  console.log(dim(`Token saved to ${TOKEN_FILE.replace(homedir(), "~")}`));
+  if (me.pro) {
+    const quota = me.unlimited
+      ? "unlimited downloads"
+      : `${me.downloadsLeft}/${me.dailyLimit} downloads left today${me.cycleLimit ? ` (${me.usedCycle}/${me.cycleLimit} in 30d)` : ""}`;
+    console.log(dim(`Pro active · ${quota}`));
+  } else {
+    console.log(dim("Free account · dedicated CLI/MCP rate limits enabled"));
+  }
+}
+
+async function logout() {
+  await rm(TOKEN_FILE, { force: true });
+  console.log("Removed saved VibeFather CLI token.");
+}
+
+async function whoami() {
+  const token = await readToken();
+  if (!token) {
+    console.log(`Not signed in. Run \`npx vibefather login <token>\` with a personal API token from ${API}/account`);
+    return;
+  }
+  const me = await getJson<WhoAmI>(`${API}/api/v1/whoami`, token);
+  console.log(`${bold(me.email)} ${dim(`(${me.plan})`)}`);
+  console.log(`  Pro: ${me.pro ? "active" : "no (free account)"}`);
+  if (me.pro) {
+    const quota = me.unlimited
+      ? "unlimited"
+      : `${me.downloadsLeft}/${me.dailyLimit} today${me.cycleLimit ? ` · ${me.usedCycle}/${me.cycleLimit} in 30 days` : ""}`;
+    console.log(`  Source downloads: ${quota}`);
+  }
 }
 
 function help() {
   console.log(`${bold("vibefather")} — original website templates for AI coding tools
 
-  npx vibefather skill [--project]        install the VibeFather skill for Claude Code, Codex, Cursor and more
-  npx vibefather mcp                      show how to connect the MCP server to your tool
-  npx vibefather search [query]           find templates
-  npx vibefather add <slug> [--dir d]     write prompt.md + DESIGN.md into your project
+  npx vibefather skill [--project]          install the VibeFather skill for Claude Code, Codex, Cursor and more
+  npx vibefather mcp                        show how to connect the MCP server to your tool
+  npx vibefather search [query]             find templates
+  npx vibefather add <slug> [--dir d]       write prompt.md + DESIGN.md into your project
   npx vibefather add <slug> --design-only
-  npx vibefather open [slug]              open a template in your browser
+  npx vibefather source <slug> [--out f]    download the runnable Build Kit zip (Pro or unlocked)
+  npx vibefather login [token]              save your personal API token from ${API}/account
+  npx vibefather whoami                     show signed-in account and plan status
+  npx vibefather logout                     remove the saved CLI token
+  npx vibefather open [slug]                open a template in your browser
 
 Browse all templates: ${API}/templates`);
 }
 
-const commands: Record<string, () => unknown> = { skill, mcp, search, add, open, login, help, "--help": help, "-h": help };
+const commands: Record<string, () => unknown> = { skill, mcp, search, add, source, open, login, logout, whoami, help, "--help": help, "-h": help };
 
 try {
   await (commands[cmd ?? "help"] ?? help)();

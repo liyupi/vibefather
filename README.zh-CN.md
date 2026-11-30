@@ -267,16 +267,16 @@ npx vibefather add interactive-science-explainer
 
 ## MCP 服务
 
-`https://mcp.vibefather.ai` 是无状态的远程 MCP 服务（Streamable HTTP），免费、不需要 API Key。接上以后，模型同时会拿到和 Skill 一样的使用说明，知道该怎么挑模板、问信息、开工。注册表描述文件见 [`server.json`](server.json)。
+`https://mcp.vibefather.ai` 是无状态的远程 MCP 服务（Streamable HTTP），免费模板免密钥即可直接使用；任何已登录用户也可在 [vibefather.ai/account](https://vibefather.ai/zh/account?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=mcp) 创建个人 API 令牌（`Authorization: Bearer vf_live_...` 或 `?token=...`），享有独立访问频率上限并直接拉取已解锁模板（Pro 会员可同时解锁全部 Pro 提示词与 `get_source` 源码下载）。接上以后，模型会自动拿到和 Skill 一样的使用说明，知道该怎么挑模板、问信息、开工。注册表描述文件见 [`server.json`](server.json)。
 
 | 工具 | 作用 |
 |---|---|
 | `search_templates` | 按关键词和标签（`landing-page`、`dark`、`threejs`、`restaurant`…）搜索模板，返回 slug、名称、一句话介绍、标签、技术栈和页面链接。 |
 | `get_template` | 单个模板的详情：介绍、技术栈、标签、灵感来源、每个在线 Demo 及生成它的模型、预览图。 |
-| `get_prompt` | 完整的 `prompt.md`，严格照做并替换 `[变量]`。Pro 模板返回需求简介、技术栈和变量。 |
+| `get_prompt` | 完整的 `prompt.md`，严格照做并替换 `[变量]`。Pro 模板默认返回需求简介、技术栈和变量，携带 Pro 或已解锁账号令牌可获取完整提示词。 |
 | `get_design_md` | 模板的 `DESIGN.md`，用来给现有项目换上这套设计。 |
 | `list_tags` | 按维度（类型、用途、人群、风格、动效、技术栈、行业）分组的全部标签和数量。 |
-| `get_source` | 怎样获取 Demo 的工程化源码（VibeFather Pro）。 |
+| `get_source` | 携带个人 API 令牌时，为 Pro 会员或已解锁模板返回 5 分钟有效的工程化源码包下载链接。 |
 
 | Prompt | 作用 |
 |---|---|
@@ -318,6 +318,10 @@ npx vibefather add <slug>                             # 写入 vibefather/<slug>
 npx vibefather add <slug> --design-only               # 只要设计系统
 npx vibefather add <slug> --dir ./design              # 指定目录
 npx vibefather open <slug>                            # 打开在线 Demo 页
+npx vibefather login <vf_live_token>                  # 可选：绑定 vibefather.ai/zh/account 的个人 API 令牌
+npx vibefather whoami                                 # 查看当前登录账号与会员状态
+npx vibefather source <slug>                          # 下载可运行源码包（Pro 或已解锁模板）
+npx vibefather logout                                 # 移除本地保存的令牌
 npx vibefather skill [--project]                      # 安装 Agent Skill
 npx vibefather mcp                                    # 打印各工具的 MCP 配置
 ```
@@ -326,7 +330,7 @@ npx vibefather mcp                                    # 打印各工具的 MCP �
 
 ## REST API 和纯文本提示词
 
-全部公开、只读、不需要 Key。
+全部公开、只读，免费模板无需密钥即可调用；也可附带 [vibefather.ai/account](https://vibefather.ai/zh/account?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=api) 生成的个人令牌 `Authorization: Bearer <vf_live_token>` 以获得独立频率上限并拉取已解锁/Pro 内容。
 
 ```bash
 curl -s "https://vibefather.ai/api/v1/templates?q=portfolio&tags=dark&limit=5"   # 搜索（JSON）

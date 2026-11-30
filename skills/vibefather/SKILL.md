@@ -27,7 +27,7 @@ Use the first option that works:
 2. `npx vibefather add <slug>` — writes `vibefather/<slug>/prompt.md` and `DESIGN.md`.
 3. Fetch `https://vibefather.ai/templates/<slug>.md`.
 
-**Pro templates:** the public prompt stops after the Variables section. Tell the user the full prompt is available to VibeFather Pro members on the template page, and offer a free template or "apply DESIGN.md only" instead. Never guess the missing parts.
+**Personal API tokens & Pro templates:** free templates work without signing in (subject to shared-IP rate limits). Any signed-in user can create a personal API token at `https://vibefather.ai/account` and authenticate via `npx vibefather login <token>` or `Authorization: Bearer <token>` on the MCP server for dedicated rate limits and to pull templates they have unlocked. For Pro templates, the public prompt stops after the Variables section; VibeFather Pro members (or users who unlocked that template) receive the full prompt and can download runnable Build Kit source zips via `get_source` / `npx vibefather source <slug>`. Otherwise, offer a free template or "apply DESIGN.md only" instead. Never guess the missing parts.
 
 ## 3. Ask for the variables — once
 

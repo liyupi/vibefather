@@ -12,7 +12,7 @@ Installs the VibeFather skill for Claude Code, Codex, Cursor, GitHub Copilot, Ge
 
 > Build me a portfolio site from a VibeFather template
 
-Or connect the MCP server (`https://mcp.vibefather.ai`, no API key):
+Or connect the MCP server (`https://mcp.vibefather.ai`, no API key needed for free templates):
 
 ```bash
 npx vibefather mcp   # prints the setup for every tool
@@ -28,6 +28,20 @@ npx vibefather open <slug>               # open the live demo page
 ```
 
 Then tell your agent: *"Build this site following vibefather/&lt;slug&gt;/prompt.md. Replace the [VARIABLES] with my details."*
+
+## Personal API tokens (Free & Pro)
+
+Any signed-in user can create a personal API token at [vibefather.ai/account](https://vibefather.ai/account) for dedicated CLI & MCP rate limits (unaffected by shared IPs) and access to templates unlocked with Credits. Pro members also unlock every Pro prompt and runnable Build Kit source zip directly from the terminal:
+
+```bash
+npx vibefather login <vf_live_token>     # saves token to ~/.config/vibefather/token (0600)
+npx vibefather whoami                    # check signed-in account and plan status
+npx vibefather add <slug>                # writes prompt.md + DESIGN.md (full prompt if Pro or unlocked)
+npx vibefather source <slug>             # downloads the runnable Build Kit zip (Pro or unlocked)
+npx vibefather logout                    # removes the saved token
+```
+
+You can also pass `VIBEFATHER_TOKEN=<token>` as an environment variable, or configure `Authorization: Bearer <token>` on your MCP client.
 
 ## License
 

@@ -1,6 +1,6 @@
 # VibeFather API reference: MCP server, REST API and plain-text prompts
 
-Everything here is public, read-only and free. No API key, no sign-up. Use it from an AI coding agent, a script, a CI job or your own tool.
+Free templates work without signing in or an API key. Any signed-in user can also create a free personal API token at [vibefather.ai/account](https://vibefather.ai/account) (`Authorization: Bearer vf_live_...`, or `?token=vf_live_...` for MCP clients without custom header support) for dedicated per-account rate limits and direct access to unlocked templates — Pro members unlock every Pro prompt and runnable Build Kit source zip.
 
 | Surface | Address | Best for |
 |---|---|---|
@@ -9,6 +9,18 @@ Everything here is public, read-only and free. No API key, no sign-up. Use it fr
 | Plain-text prompt | `https://vibefather.ai/templates/<slug>.md` | Pasting into any AI tool, `curl` from an agent |
 | Agent Skill | `https://vibefather.ai/skill.md`, `/.well-known/agent-skills/index.json` | `npx skills add https://vibefather.ai` |
 | LLM index | `https://vibefather.ai/llms.txt`, `/llms-full.txt` | LLMs, answer engines and crawlers |
+
+## Authentication & rate limits
+
+To prevent bulk scraping while keeping interactive coding workflows smooth, core asset endpoints (`prompt.md` and `DESIGN.md` across MCP and REST) enforce rolling unique-template limits. Fetching the same template's `prompt` + `DESIGN.md` together counts as 1 template, and metadata/search calls (`search_templates`, `get_template`, `GET /api/v1/templates`, `GET /api/v1/templates/<slug>`) do not consume unique-template slots.
+
+| Tier | Auth | Unique templates (prompt / DESIGN.md) | Request burst |
+|---|---|---|---|
+| Anonymous | None (per IP / IPv6 `/64`) | 30 / hour · 60 / 24h | 30 req/min · 180 req/hour |
+| Free account | Personal API token (`vf_live_...`) | 50 / hour · 120 / 24h | 45 req/min · 300 req/hour |
+| VibeFather Pro | Personal API token (`vf_live_...`) | 80 / hour · 200 / 24h | 60 req/min · 480 req/hour |
+
+Create up to 5 personal tokens at [vibefather.ai/account](https://vibefather.ai/account). Automated bulk archivers are blocked (`403`).
 
 ## MCP server
 
@@ -42,7 +54,7 @@ Returns the title, one line, stack, tags, access (free or Pro), page URL, every 
 |---|---|
 | `slug` | string |
 
-Returns the complete `prompt.md`: stack, file structure, pages, sections, copy as `[VARIABLES]`, colors, fonts, spacing, motion, assets and checks. Follow it exactly and replace the variables. For Pro templates the public prompt stops after the Variables section and says so.
+Returns the complete `prompt.md`: stack, file structure, pages, sections, copy as `[VARIABLES]`, colors, fonts, spacing, motion, assets and checks. Follow it exactly and replace the variables. For Pro templates, unauthenticated requests stop after the Variables section; pass a personal API token (Pro membership or unlocked template) to receive the full prompt.
 
 #### `get_design_md`
 
@@ -61,8 +73,9 @@ No arguments. Returns every tag as `facet: slug — Name (count)`. Facets: `type
 | Argument | Type |
 |---|---|
 | `slug` | string |
+| `exampleId` | string, optional |
 
-Explains how to download the engineered source code of a demo (VibeFather Pro).
+Returns a 5-minute presigned download URL for the runnable Build Kit source zip when authenticated with a personal API token (VibeFather Pro or a template unlocked on your account).
 
 ### Prompts
 
@@ -95,7 +108,7 @@ Search and list templates.
 | `type` | One type slug: `landing-page`, `saas`, `portfolio`, `ecommerce`, `dashboard`, `docs`, `explainer`, `game`, `toy`… |
 | `style` | One style slug: `dark`, `minimal`, `editorial`, `brutalist`, `retro`, `glass`, `playful`… |
 | `sort` | `popular` (default) or `latest` |
-| `limit` | 1–100, default 30 |
+| `limit` | 1–50, default 30 |
 
 ```bash
 curl -s "https://vibefather.ai/api/v1/templates?q=portfolio&tags=dark&limit=2"
@@ -129,6 +142,14 @@ The prompt as `text/markdown`. Same content as `https://vibefather.ai/templates/
 ### `GET /api/v1/templates/<slug>/design`
 
 The template's `DESIGN.md` as `text/markdown`.
+
+### `GET /api/v1/templates/<slug>/source`
+
+Requires `Authorization: Bearer <vf_live_token>` (or browser session). Returns a 5-minute presigned JSON download link for the runnable Build Kit zip when you have VibeFather Pro or have unlocked that template.
+
+### `GET /api/v1/whoami`
+
+Requires `Authorization: Bearer <vf_live_token>`. Returns the signed-in account email, plan (`free`, `pro_monthly`, `pro_yearly`, `pro_lifetime`), and source download quota.
 
 ### `GET /api/v1/badge?m=templates|sites|models`
 
