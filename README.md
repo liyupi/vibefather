@@ -208,22 +208,22 @@ A few of the <!-- T -->670+<!-- /T --> templates. Every image is a real demo bui
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/e-commerce-admin-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/e-commerce-admin-dashboard/50ff67d1-9248-4f08-a292-75605e63dd4a/webp.51855ee54f.webp" width="100%" alt="E-commerce Admin Dashboard: vibe coding website template, live demos built by DeepSeek V4.1 Flash, GLM-5.3 and Gemini 4 Neon"></a><br>
-<b><a href="https://vibefather.ai/templates/e-commerce-admin-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">E-commerce Admin Dashboard</a></b><br>
-<sub>Clean store-admin app: KPI cards, a hand-rolled revenue chart, orders table with filters, product editor and inventory alerts.</sub><br>
-<sub>DeepSeek V4.1 Flash · GLM-5.3 · Gemini 4 Neon · <a href="https://vibefather.ai/templates/e-commerce-admin-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/e-commerce-admin-dashboard/prompt.md">Prompt</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/mechanical-keyboard-configurator/80b7609f-06d5-4837-903c-072e7f9833ec/webp.7f62677ecc.webp" width="100%" alt="Mechanical Keyboard Configurator: vibe coding website template, live demos built by Gemini 4 Neon and GPT-6.2 Astra"></a><br>
-<b><a href="https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Mechanical Keyboard Configurator</a></b><br>
-<sub>Shape a working keyboard in 3D, hear its switches and compare two builds.</sub><br>
-<sub>Gemini 4 Neon · GPT-6.2 Astra · <a href="https://vibefather.ai/templates/mechanical-keyboard-configurator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/mechanical-keyboard-configurator/prompt.md">Prompt</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-photo-gallery/dc09a434-d7f5-413a-b789-1f40dd8a8342/webp.0d8448df86.webp" width="100%" alt="3D Photo Gallery: vibe coding website template, live demos built by Gemini 4 Carbon, Claude Opus 5.5 and Claude Sonnet 5.5"></a><br>
 <b><a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Photo Gallery</a></b><br>
 <sub>An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.</sub><br>
 <sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-photo-gallery/prompt.md">Prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/stock-trading-dashboard/28012101-7c1c-4895-a52f-b46a7f8b866e/webp.e4b97e05e3.webp" width="100%" alt="Stock Trading Dashboard: vibe coding website template, live demos built by Gemini 4 Neon, Kimi K3.1 Pro, GLM-5.4, MiniMax M4 and GPT-6.2 Astra"></a><br>
+<b><a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Stock Trading Dashboard</a></b><br>
+<sub>Explore a fictional market, read its tape, and follow a paper order from ticket to fill.</sub><br>
+<sub>Gemini 4 Neon · Kimi K3.1 Pro · GLM-5.4 · MiniMax M4 · GPT-6.2 Astra · <a href="https://vibefather.ai/templates/stock-trading-dashboard?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/stock-trading-dashboard/prompt.md">Prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/webp.0caa7aa19f.webp" width="100%" alt="Y2K Chrome Fashion Drop Page: vibe coding website template, live demos built by Gemini 4 Carbon, Claude Opus 5.5 and Claude Sonnet 5.5"></a><br>
+<b><a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Y2K Chrome Fashion Drop Page</a></b><br>
+<sub>A limited clothing drop page with a liquid-metal 3D wordmark, live countdown and sticker-slapped products.</sub><br>
+<sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/y2k-chrome-fashion-drop-page/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 <tr>
