@@ -58,8 +58,9 @@ function renderGallery(items, lang) {
 
 function renderModels(models, lang) {
   const top = models.slice(0, 8);
+  const modelBase = lang === "zh" ? `${SITE}/zh/models` : `${SITE}/models`;
   const links = top
-    .map((m) => `[${m.name}](${SITE}/models/${m.slug}?${UTM}models) <sub>${m.sites}</sub>`)
+    .map((m) => `[${m.name}](${modelBase}/${m.slug}?${UTM}models) <sub>${m.sites}</sub>`)
     .join(" \u00b7 ");
   const more =
     models.length > top.length
@@ -68,6 +69,14 @@ function renderModels(models, lang) {
         : ` \u00b7 [${ZH.allModels} ${models.length} ${ZH.modelsUnit} \u2192](${SITE}/zh/models?${UTM}models)`
       : "";
   return lang === "en" ? `**Latest models:** ${links}${more}` : `**${ZH.latestModels}** ${links}${more}`;
+}
+
+function renderSeasonal(seasonal, lang) {
+  if (!seasonal || !seasonal.count) return "";
+  if (lang === "zh") {
+    return `> \ud83c\udf84 **\u5723\u8bde\u4e92\u52a8\u793c\u7269\u7279\u8f91\uff1a** [\u5df2\u4e0a\u7ebf ${seasonal.count} \u5957\u539f\u521b 3D \u5723\u8bde\u4e92\u52a8\u793c\u7269\u4e0e\u7535\u5b50\u8d3a\u5361\u7f51\u7ad9\u6a21\u677f](${seasonal.urlZh}?${UTM}seasonal) \u2014 \u5728\u7ebf\u8bd5\u73a9\u62c6\u793c\u3001\u5b9a\u5236\u4e13\u5c5e \`#gift=\` \u795d\u798f\u94fe\u63a5\u4e0e 60fps \u89c6\u9891\u5bfc\u51fa\u3002`;
+  }
+  return `> \ud83c\udf84 **Christmas Special:** [${seasonal.count} interactive 3D Christmas gift & holiday website templates](${seasonal.urlEn}?${UTM}seasonal) \u2014 3D gift boxes, wax-seal cards, advent calendars & crystal music boxes with live demos, prompts & source code.`;
 }
 
 function replaceBlock(src, name, body) {
@@ -88,6 +97,7 @@ for (const [file, lang] of [
   content = replaceInline(content, "T", data.counts.templatesFloor);
   content = replaceInline(content, "S", data.counts.sitesFloor);
   content = replaceInline(content, "M", String(data.counts.models));
+  content = replaceBlock(content, "SEASONAL", renderSeasonal(data.seasonal, lang));
   content = replaceBlock(content, "GALLERY", renderGallery(data.gallery, lang));
   content = replaceBlock(content, "MODELS", renderModels(data.models, lang));
   writeFileSync(file, content);

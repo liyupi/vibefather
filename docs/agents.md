@@ -1,4 +1,4 @@
-# Use VibeFather in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and 28 more AI coding tools
+# Use VibeFather in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI and 33 more AI coding tools
 
 VibeFather gives your AI coding tool a library of original website templates, each with a live demo, the exact build prompt and a DESIGN.md. There are three ways in, and you only need one:
 
@@ -100,6 +100,36 @@ npx skills add https://vibefather.ai -g -a opencode
 **Tip:** Use a strong coding model for the first build — long prompts with exact motion specs reward it.
 
 Setup page with one-click buttons: [vibefather.ai/ai/opencode](https://vibefather.ai/ai/opencode?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
+
+### T3 Code
+
+*Open-source control plane for coding agents.* T3 Code orchestrates Claude Code, Codex, OpenCode, Cursor and other coding agents from one fast desktop control plane, making it easy to launch and review multi-file VibeFather builds in parallel.
+
+**MCP server**: add a remote MCP server (Streamable HTTP) named `vibefather` with the URL `https://mcp.vibefather.ai` in T3 Code's MCP settings.
+
+**Tip:** Connect the VibeFather MCP server in your underlying agent (Claude Code, Codex or OpenCode), then dispatch template builds straight from T3 Code.
+
+Setup page with one-click buttons: [vibefather.ai/ai/t3-code](https://vibefather.ai/ai/t3-code?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
+
+### Aider
+
+*Open-source Git-native AI pair programmer in the terminal.* Aider edits files directly inside your Git repository and commits every step cleanly, so you can build a VibeFather template with any frontier or open-weight model and diff every change.
+
+**MCP server**: add a remote MCP server (Streamable HTTP) named `vibefather` with the URL `https://mcp.vibefather.ai` in Aider's MCP settings.
+
+**Tip:** Save the template's prompt.md and DESIGN.md in the repo root and pass them to Aider with --read so it preserves every token and section.
+
+Setup page with one-click buttons: [vibefather.ai/ai/aider](https://vibefather.ai/ai/aider?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
+
+### Grok Build
+
+*xAI's coding agent powered by Grok models.* Grok Build brings xAI's frontier Grok models straight to multi-file web engineering, taking a complete VibeFather prompt from spec to live preview.
+
+**MCP server**: add a remote MCP server (Streamable HTTP) named `vibefather` with the URL `https://mcp.vibefather.ai` in Grok Build's MCP settings.
+
+**Tip:** Start in an empty project folder and paste the full prompt including the Stack and motion section.
+
+Setup page with one-click buttons: [vibefather.ai/ai/grok-build](https://vibefather.ai/ai/grok-build?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
 
 ### Pi
 
@@ -531,6 +561,26 @@ npx skills add https://vibefather.ai -g -a codebuddy
 **Tip:** Run it in a fresh folder and let it install dependencies when asked.
 
 Setup page with one-click buttons: [vibefather.ai/ai/codebuddy](https://vibefather.ai/ai/codebuddy?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
+
+### Tongyi Lingma
+
+*Alibaba's AI IDE and coding assistant powered by Qwen.* Tongyi Lingma brings Qwen's latest coding models into its AI IDE and VS Code / JetBrains extensions, letting you turn a VibeFather prompt into a full multi-file project.
+
+**MCP server**: add a remote MCP server (Streamable HTTP) named `vibefather` with the URL `https://mcp.vibefather.ai` in Tongyi Lingma's MCP settings.
+
+**Tip:** Switch to Agent / Developer mode so Lingma scaffolds and edits the whole project instead of answering in chat.
+
+Setup page with one-click buttons: [vibefather.ai/ai/lingma](https://vibefather.ai/ai/lingma?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
+
+### Baidu Comate
+
+*Baidu's AI coding assistant with the Zulu autonomous agent.* Comate's Zulu agent plans and executes multi-file frontend builds across VS Code and JetBrains, making it easy to reproduce a VibeFather template end to end.
+
+**MCP server**: add a remote MCP server (Streamable HTTP) named `vibefather` with the URL `https://mcp.vibefather.ai` in Baidu Comate's MCP settings.
+
+**Tip:** Use Zulu mode in a fresh workspace and paste the complete prompt.md.
+
+Setup page with one-click buttons: [vibefather.ai/ai/comate](https://vibefather.ai/ai/comate?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=agents)
 
 ## App builders in the browser
 
