@@ -53,16 +53,18 @@ Returns the title, one line, stack, tags, access (free or Pro), page URL, every 
 | Argument | Type |
 |---|---|
 | `slug` | string |
+| `lang` | `"en" \| "zh"`, optional (default `"en"`) |
 
-Returns the complete `prompt.md`: stack, file structure, pages, sections, copy as `[VARIABLES]`, colors, fonts, spacing, motion, assets and checks. Follow it exactly and replace the variables. For Pro templates, unauthenticated requests stop after the Variables section; pass a personal API token (Pro membership or unlocked template) to receive the full prompt.
+Returns the complete `prompt.md` (or Simplified Chinese `prompt.zh-CN.md` when `lang="zh"`): stack, file structure, pages, sections, copy as `[VARIABLES]`, colors, fonts, spacing, motion, assets and checks. Follow it exactly and replace the variables. For Pro templates, unauthenticated requests stop after the Variables section; pass a personal API token (Pro membership or unlocked template) to receive the full prompt.
 
 #### `get_design_md`
 
 | Argument | Type |
 |---|---|
 | `slug` | string |
+| `lang` | `"en" \| "zh"`, optional (default `"en"`) |
 
-Returns the template's `DESIGN.md`: color tokens, typography, spacing, radius, components, motion and rules. Use it to restyle an existing project without touching its content.
+Returns the template's `DESIGN.md` (or Simplified Chinese `DESIGN.zh-CN.md` when `lang="zh"`): color tokens, typography, spacing, radius, components, motion and rules. Use it to restyle an existing project without touching its content.
 
 #### `list_tags`
 
@@ -137,11 +139,11 @@ One template: `title`, `tagline`, `descriptor`, `description`, `stack`, `pages`,
 
 ### `GET /api/v1/templates/<slug>/prompt`
 
-The prompt as `text/markdown`. Same content as `https://vibefather.ai/templates/<slug>.md`.
+The prompt as `text/markdown`. Same content as `https://vibefather.ai/templates/<slug>.md`. Pass `?lang=zh&raw=1` for raw Simplified Chinese `prompt.zh-CN.md` (or fetch `https://vibefather.ai/zh/templates/<slug>.md` for the full Chinese GEO Markdown).
 
 ### `GET /api/v1/templates/<slug>/design`
 
-The template's `DESIGN.md` as `text/markdown`.
+The template's `DESIGN.md` as `text/markdown`. Pass `?lang=zh` for Simplified Chinese `DESIGN.zh-CN.md`.
 
 ### `GET /api/v1/templates/<slug>/source`
 

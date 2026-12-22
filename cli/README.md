@@ -23,6 +23,7 @@ npx vibefather mcp   # prints the setup for every tool
 ```bash
 npx vibefather search "dark saas"
 npx vibefather add <slug>                # vibefather/<slug>/prompt.md + DESIGN.md
+npx vibefather add <slug> --lang zh      # Simplified Chinese prompt.zh-CN.md + DESIGN.zh-CN.md (--lang both for EN + ZH)
 npx vibefather add <slug> --design-only  # just the design system
 npx vibefather open <slug>               # open the live demo page
 ```

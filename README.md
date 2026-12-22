@@ -41,7 +41,7 @@
 
 **VibeFather** is a library of original **vibe coding website templates** built for AI coding agents. Every template comes with a live demo, the exact build prompt that produced it (`prompt.md`, with your content as `[VARIABLES]`) and a standalone design system (`DESIGN.md`). This repository holds the open-source integrations that put the whole library inside your AI coding tool: the **VibeFather Agent Skill**, the **remote MCP server** descriptor, and the **`vibefather` CLI**.
 
-Ask *"build me a website for my coffee shop: warm, with a menu and order-ahead pickup"* and your agent searches the library, shows you 2–4 templates with live demo links, asks for your café name and details in one message, then builds the site with the same stack, layout, colors, fonts and motion as the demo. It works for landing pages, SaaS websites, portfolios, online stores, dashboards, docs, interactive explainers, 3D scenes and browser games, in React, Tailwind CSS, Three.js, GSAP, Motion or plain HTML. The demos were built by <!-- M -->16<!-- /M --> AI models (Claude, GPT, Gemini, Grok, Kimi, GLM, MiniMax and DeepSeek), so you can also see how each model handles the same front-end prompt.
+Ask *"build me a website for my coffee shop: warm, with a menu and order-ahead pickup"* and your agent searches the library, shows you 2–4 templates with live demo links, asks for your café name and details in one message, then builds the site with the same stack, layout, colors, fonts and motion as the demo. It works for landing pages, SaaS websites, portfolios, online stores, dashboards, docs, interactive explainers, 3D scenes and browser games, in React, Tailwind CSS, Three.js, GSAP, Motion or plain HTML. The demos were built by <!-- M -->17<!-- /M --> AI models (Claude, GPT, Gemini, Grok, Kimi, GLM, MiniMax and DeepSeek), so you can also see how each model handles the same front-end prompt.
 
 <p align="center">
   <img src="assets/agent-demo.webp" width="100%" alt="An AI coding agent using the VibeFather skill: the user asks for a coffee shop website, the agent suggests three templates with live demos, asks for the details once, and builds the site">
@@ -178,6 +178,20 @@ A few of the <!-- T -->790+<!-- /T --> templates. Every image is a real demo bui
 <sub>GLM-5.3 · DeepSeek V4.1 Flash · GLM-5.4 · <a href="https://vibefather.ai/templates/aquarium-exhibits-and-tickets-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/aquarium-exhibits-and-tickets-website/prompt.md">Prompt</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/2c7af816-7965-402c-9037-38552af7d87a/webp.6a3754e947.webp" width="100%" alt="Browser AI Code IDE Studio: vibe coding website template, live demos built by Claude Opus 5.6"></a><br>
+<b><a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Browser AI Code IDE Studio</a></b><br>
+<sub>Zero-backend runnable browser AI coding IDE: multi-file syntax editor, live preview sandbox, streaming AI inline green/red diffs, Cmd+K.</sub><br>
+<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/browser-ai-code-ide-studio/prompt.md">Prompt</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/2aa9d91f-dc29-4ccf-a87e-94cfdf444e4c/webp.2523a8dc13.webp" width="100%" alt="Cinematic Scroll Product Story: vibe coding website template, live demos built by GLM-5.4, Gemini 4 Neon, Claude Opus 5.5, Claude Sonnet 5.5, Kimi K3.1 Pro, MiniMax M4, GPT-6.2 Sol, GPT-6.3 Astra and DeepSeek V4.1 Flash"></a><br>
+<b><a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Cinematic Scroll Product Story</a></b><br>
+<sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub><br>
+<sub>GLM-5.4 · Gemini 4 Neon · Claude Opus 5.5 · Claude Sonnet 5.5 · Kimi K3.1 Pro · MiniMax M4 · GPT-6.2 Sol · GPT-6.3 Astra · DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/cinematic-scroll-product-story/prompt.md">Prompt</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-electric-hypercar-showroom-film/e7c0d5bc-b74f-4ccc-bf16-7b2d25940359/webp.ca63f6fb82.webp" width="100%" alt="3D Electric Hypercar Showroom Film: vibe coding website template, live demos built by GPT-6.3 Astra"></a><br>
 <b><a href="https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Electric Hypercar Showroom Film</a></b><br>
 <sub>Commercial Three.js 3D electric hypercar launch studio: opening dihedral scissor doors, active aero wing, 6 metallic paints, 5 film.</sub><br>
@@ -189,14 +203,14 @@ A few of the <!-- T -->790+<!-- /T --> templates. Every image is a real demo bui
 <sub>An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.</sub><br>
 <sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-photo-gallery/prompt.md">Prompt</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/film-storyboard-shotlist-studio/c09fd326-17ba-4438-8fea-aaf619b7e8a3/webp.7fb8adb840.webp" width="100%" alt="Film Storyboard Shotlist Studio: vibe coding website template, live demos built by GPT-6.3 Astra and MiniMax M4"></a><br>
+<b><a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Film Storyboard Shotlist Studio</a></b><br>
+<sub>Commercial film storyboard, top-down camera/lighting blocking floorplan and interactive animatic shotlist studio with call-sheet PDF export.</sub><br>
+<sub>GPT-6.3 Astra · MiniMax M4 · <a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/film-storyboard-shotlist-studio/prompt.md">Prompt</a></sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-murano-glass-christmas-bauble-lab/9cd96684-af55-48bb-9a08-42aaded8afc2/webp.74eeb29525.webp" width="100%" alt="3D Murano Glass Christmas Bauble Lab: vibe coding website template, live demos built by MiniMax M4 and GPT-6.3 Astra"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Murano Glass Christmas Bauble Lab</a></b><br>
-<sub>Venetian Murano glassblowing Three.js 3D Christmas ornament studio: sculpt silhouettes, swirl ruby/cobalt glass & 24K gold leaf, tap for.</sub><br>
-<sub>MiniMax M4 · GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-murano-glass-christmas-bauble-lab/prompt.md">Prompt</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/black-hole-interactive-explainer/e08ad67c-5e56-4f03-b4a3-5cd6879e1641/webp.4c5100d742.webp" width="100%" alt="Black Hole Interactive Explainer: vibe coding website template, live demos built by GPT-6.2 Sol and Gemini 4 Neon"></a><br>
 <b><a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Black Hole Interactive Explainer</a></b><br>
@@ -209,19 +223,19 @@ A few of the <!-- T -->790+<!-- /T --> templates. Every image is a real demo bui
 <sub>Interactive data warehouse DAG and column-level lineage studio with schema blast-radius simulator, live SQL CTEs, SLA/cost ops and.</sub><br>
 <sub>GLM-5.4 · <a href="https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/data-warehouse-dag-lineage-studio/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/webp.0caa7aa19f.webp" width="100%" alt="Y2K Chrome Fashion Drop Page: vibe coding website template, live demos built by Gemini 4 Carbon, Claude Opus 5.5 and Claude Sonnet 5.5"></a><br>
 <b><a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Y2K Chrome Fashion Drop Page</a></b><br>
 <sub>A limited clothing drop page with a liquid-metal 3D wordmark, live countdown and sticker-slapped products.</sub><br>
 <sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/y2k-chrome-fashion-drop-page/prompt.md">Prompt</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/2aa9d91f-dc29-4ccf-a87e-94cfdf444e4c/webp.2523a8dc13.webp" width="100%" alt="Cinematic Scroll Product Story: vibe coding website template, live demos built by GLM-5.4, Gemini 4 Neon, Claude Opus 5.5, Claude Sonnet 5.5, Kimi K3.1 Pro, MiniMax M4, GPT-6.2 Sol, GPT-6.3 Astra and DeepSeek V4.1 Flash"></a><br>
-<b><a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Cinematic Scroll Product Story</a></b><br>
-<sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub><br>
-<sub>GLM-5.4 · Gemini 4 Neon · Claude Opus 5.5 · Claude Sonnet 5.5 · Kimi K3.1 Pro · MiniMax M4 · GPT-6.2 Sol · GPT-6.3 Astra · DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/cinematic-scroll-product-story/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio: vibe coding website template, live demos built by GPT-6.3 Astra"></a><br>
+<b><a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Kinetic Lyric Quote Reel Studio</a></b><br>
+<sub>Beat-synced kinetic typography lyric & spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/kinetic-lyric-quote-reel-studio/prompt.md">Prompt</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/hot-air-balloon-rides-website/df560261-d0e6-4351-acab-f8d7c719fae6/webp.e64850fbca.webp" width="100%" alt="Hot Air Balloon Rides Website: vibe coding website template, live demos built by DeepSeek V4.1 Flash, GLM-5.3 and Gemini 4 Neon"></a><br>
@@ -229,25 +243,11 @@ A few of the <!-- T -->790+<!-- /T --> templates. Every image is a real demo bui
 <sub>A dawn-soft balloon ride site with a flight timeline, packages, gift vouchers, and a saved booking request.</sub><br>
 <sub>DeepSeek V4.1 Flash · GLM-5.3 · Gemini 4 Neon · <a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/hot-air-balloon-rides-website/prompt.md">Prompt</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/nonlinear-browser-video-editor-nle-lab/7285153f-60c1-4719-b27f-57b18ff590f1/webp.a9cd868db5.webp" width="100%" alt="Nonlinear Browser Video Editor NLE Lab: vibe coding website template, live demos built by GPT-6.3 Astra"></a><br>
-<b><a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Nonlinear Browser Video Editor NLE Lab</a></b><br>
-<sub>True multi-track browser NLE video editor with razor split, trim, 6 transitions, LUT color grading, live RGB Parade scopes, audio mixer.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/nonlinear-browser-video-editor-nle-lab/prompt.md">Prompt</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/webp.be89286092.webp" width="100%" alt="Interactive 3D Globe Travel Journal: vibe coding website template, live demos built by Gemini 4 Neon, Claude Opus 5.5, GLM-5.4, MiniMax M4, DeepSeek V4.1 Flash, Kimi K3.1 Pro, GPT-6.2 Sol and Claude Sonnet 5.5"></a><br>
-<b><a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Interactive 3D Globe Travel Journal</a></b><br>
-<sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub><br>
-<sub>Gemini 4 Neon · Claude Opus 5.5 · GLM-5.4 · MiniMax M4 · DeepSeek V4.1 Flash · Kimi K3.1 Pro · GPT-6.2 Sol · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/interactive-3d-globe-travel-journal/prompt.md">Prompt</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio: vibe coding website template, live demos built by GPT-6.3 Astra"></a><br>
-<b><a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Kinetic Lyric Quote Reel Studio</a></b><br>
-<sub>Beat-synced kinetic typography lyric & spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/kinetic-lyric-quote-reel-studio/prompt.md">Prompt</a></sub>
+<a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/webgl-video-transitions-shader-lab/ac56646f-d244-4ca8-93b3-e640e9ba0d70/webp.95c09b8a96.webp" width="100%" alt="WebGL Video Transitions Shader Lab: vibe coding website template, live demos built by GPT-6.3 Astra"></a><br>
+<b><a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">WebGL Video Transitions Shader Lab</a></b><br>
+<sub>Pro 16-transition WebGL2 optical video wipe lab with live A/B motion clips, draggable Bezier easing, whoosh audio and GLSL/WebM export.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Live demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/webgl-video-transitions-shader-lab/prompt.md">Prompt</a></sub>
 </td>
 </tr>
 </table>
@@ -260,7 +260,7 @@ A few of the <!-- T -->790+<!-- /T --> templates. Every image is a real demo bui
 Many templates have demos from two or more models built from the identical prompt, so you can compare Claude, GPT, Gemini, Grok, Kimi, GLM, MiniMax and DeepSeek on real front-end work, side by side. A comparison page appears automatically as soon as two models have built the same template.
 
 <!-- MODELS:START -->
-**Latest models:** [GPT-6.3 Astra](https://vibefather.ai/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>153</sub> · [MiniMax M4](https://vibefather.ai/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [Gemini 4 Neon](https://vibefather.ai/models/gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>376</sub> · [all 16 models →](https://vibefather.ai/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
+**Latest models:** [Claude Opus 5.6](https://vibefather.ai/models/claude-opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [GPT-6.3 Astra](https://vibefather.ai/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>153</sub> · [MiniMax M4](https://vibefather.ai/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [all 17 models →](https://vibefather.ai/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
 <!-- MODELS:END -->
 
 <p align="center">
@@ -277,8 +277,8 @@ See every model and what it built at [vibefather.ai/models](https://vibefather.a
 |---|---|
 | `search_templates` | Search templates by words and tag slugs (`landing-page`, `dark`, `threejs`, `restaurant`…). Returns slug, title, one line, tags, stack and the page link. |
 | `get_template` | Details for one template: description, stack, tags, credits, every live demo with the model that built it, and a preview image. |
-| `get_prompt` | The complete `prompt.md`. Follow it exactly and replace the `[VARIABLES]`. Pro templates return the brief, stack and variables unless authenticated with Pro or an unlocked template. |
-| `get_design_md` | The template's `DESIGN.md`, to apply its look to an existing project. |
+| `get_prompt` | The complete `prompt.md` (pass optional `lang: "zh"` for Simplified Chinese). Follow it exactly and replace the `[VARIABLES]`. Pro templates return the brief, stack and variables unless authenticated with Pro or an unlocked template. |
+| `get_design_md` | The template's `DESIGN.md` (pass optional `lang: "zh"` for Simplified Chinese `DESIGN.zh-CN.md`), to apply its look to an existing project. |
 | `list_tags` | All tags grouped by facet (type, use case, role, style, effect, stack, industry) with counts. |
 | `get_source` | Returns a 5-minute download URL for the runnable Build Kit source zip when authenticated with a personal API token (Pro or unlocked template). |
 
@@ -319,6 +319,7 @@ curl -s https://vibefather.ai/skill.md -o ~/.claude/skills/vibefather/SKILL.md
 ```bash
 npx vibefather search "dark saas"                     # find templates
 npx vibefather add <slug>                             # writes vibefather/<slug>/prompt.md + DESIGN.md
+npx vibefather add <slug> --lang zh                   # Simplified Chinese prompt.zh-CN.md + DESIGN.zh-CN.md (--lang both for EN + ZH)
 npx vibefather add <slug> --design-only               # just the design system
 npx vibefather add <slug> --dir ./design              # choose the folder
 npx vibefather open <slug>                            # open the live demo page

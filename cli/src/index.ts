@@ -95,30 +95,54 @@ async function search() {
 
 async function add() {
   const slug = args[0];
-  if (!slug) throw new Error("Usage: npx vibefather add <slug> [--dir <path>] [--design-only]");
+  if (!slug) throw new Error("Usage: npx vibefather add <slug> [--lang en|zh|both] [--dir <path>] [--design-only]");
   const dir = path.resolve(String(flags.get("dir") ?? path.join("vibefather", slug)));
   const designOnly = flags.has("design-only");
+  const rawLang = String(flags.get("lang") ?? "en").toLowerCase();
+  const lang: "en" | "zh" | "both" = rawLang === "zh" || rawLang === "zh-cn" ? "zh" : rawLang === "both" ? "both" : "en";
+  const wantEn = lang === "en" || lang === "both";
+  const wantZh = lang === "zh" || lang === "both";
   const token = await readToken();
-  const [meta, designRes, promptRes] = await Promise.all([
+  const [meta, designEnRes, promptEnRes, designZhRes, promptZhRes] = await Promise.all([
     getJson<{ title?: string; name: string; descriptor: string; demo: string | null; links: { page: string } }>(
       `${API}/api/v1/templates/${encodeURIComponent(slug)}`,
       token,
     ),
-    getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/design`, token),
-    designOnly ? Promise.resolve({ text: "", access: null }) : getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/prompt?via=cli`, token),
+    wantEn ? getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/design`, token) : Promise.resolve(null),
+    wantEn && !designOnly ? getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/prompt?via=cli`, token) : Promise.resolve(null),
+    wantZh ? getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/design?lang=zh`, token) : Promise.resolve(null),
+    wantZh && !designOnly ? getText(`${API}/api/v1/templates/${encodeURIComponent(slug)}/prompt?lang=zh&raw=1&via=cli`, token) : Promise.resolve(null),
   ]);
   await mkdir(dir, { recursive: true });
-  await writeFile(path.join(dir, "DESIGN.md"), designRes.text);
-  if (!designOnly) await writeFile(path.join(dir, "prompt.md"), promptRes.text);
+  const written: string[] = [];
+  if (designEnRes) {
+    await writeFile(path.join(dir, "DESIGN.md"), designEnRes.text);
+    written.push("DESIGN.md");
+  }
+  if (promptEnRes) {
+    await writeFile(path.join(dir, "prompt.md"), promptEnRes.text);
+    written.push("prompt.md");
+  }
+  if (designZhRes) {
+    await writeFile(path.join(dir, "DESIGN.zh-CN.md"), designZhRes.text);
+    written.push("DESIGN.zh-CN.md");
+  }
+  if (promptZhRes) {
+    await writeFile(path.join(dir, "prompt.zh-CN.md"), promptZhRes.text);
+    written.push("prompt.zh-CN.md");
+  }
   const rel = path.relative(process.cwd(), dir) || ".";
-  const badge = promptRes.access === "pro" ? dim("  [Pro unlocked]") : promptRes.access === "unlocked" ? dim("  [Unlocked]") : "";
+  const access = promptEnRes?.access ?? promptZhRes?.access ?? null;
+  const badge = access === "pro" ? dim("  [Pro unlocked]") : access === "unlocked" ? dim("  [Unlocked]") : "";
   console.log(bold(meta.title ?? `${meta.name} — ${meta.descriptor}`) + badge);
-  console.log(`  ${designOnly ? "" : `${rel}/prompt.md\n  `}${rel}/DESIGN.md`);
+  for (const f of written) console.log(`  ${rel}/${f}`);
   console.log(`  live demo: ${meta.demo ?? meta.links.page}`);
+  const primaryPrompt = lang === "zh" ? `${rel}/prompt.zh-CN.md` : `${rel}/prompt.md`;
+  const primaryDesign = lang === "zh" ? `${rel}/DESIGN.zh-CN.md` : `${rel}/DESIGN.md`;
   console.log(
     designOnly
-      ? `\nNext: ask your agent "Apply the design system in ${rel}/DESIGN.md to this project."`
-      : `\nNext: ask your agent "Build this site following ${rel}/prompt.md. Replace the [VARIABLES] with my details."`,
+      ? `\nNext: ask your agent "Apply the design system in ${primaryDesign} to this project."`
+      : `\nNext: ask your agent "Build this site following ${primaryPrompt}. Replace the [VARIABLES] with my details."`,
   );
 }
 
@@ -256,6 +280,7 @@ function help() {
   npx vibefather mcp                        show how to connect the MCP server to your tool
   npx vibefather search [query]             find templates
   npx vibefather add <slug> [--dir d]       write prompt.md + DESIGN.md into your project
+  npx vibefather add <slug> --lang zh       write Simplified Chinese prompt.zh-CN.md + DESIGN.zh-CN.md (or --lang both)
   npx vibefather add <slug> --design-only
   npx vibefather source <slug> [--out f]    download the runnable Build Kit zip (Pro or unlocked)
   npx vibefather login [token]              save your personal API token from ${API}/account

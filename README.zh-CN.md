@@ -41,7 +41,7 @@
 
 **VibeFather** 是一个专为 AI 编程工具打造的原创 **vibe coding 网站模板库**。每个模板都配有在线 Demo、生成这个 Demo 用的原版提示词（`prompt.md`，你的内容写成 `[变量]`）和一份独立的设计系统（`DESIGN.md`）。这个仓库放的是把整个模板库接进 AI 编程工具的开源组件：**VibeFather Agent Skill**、**远程 MCP 服务**的描述文件，以及命令行工具 **`vibefather` CLI**。
 
-跟 AI 说一句"帮我的咖啡店做个网站，温暖一点，要有菜单和到店自取下单"，它会去模板库里搜索，给你看 2–4 个带在线 Demo 的模板；你选好以后，它一次性问清店名等信息，再用和 Demo 一样的技术栈、布局、配色、字体和动效把网站做出来。落地页、SaaS 官网、作品集、电商网站、数据看板、文档站、交互式讲解、3D 场景、网页小游戏都能做，技术栈覆盖 React、Tailwind CSS、Three.js、GSAP、Motion 和纯 HTML。Demo 由 <!-- M -->16<!-- /M --> 个 AI 大模型生成（Claude、GPT、Gemini、Grok、Kimi、GLM、MiniMax、DeepSeek），同一份前端提示词在不同模型手里的效果也能直接对比。
+跟 AI 说一句"帮我的咖啡店做个网站，温暖一点，要有菜单和到店自取下单"，它会去模板库里搜索，给你看 2–4 个带在线 Demo 的模板；你选好以后，它一次性问清店名等信息，再用和 Demo 一样的技术栈、布局、配色、字体和动效把网站做出来。落地页、SaaS 官网、作品集、电商网站、数据看板、文档站、交互式讲解、3D 场景、网页小游戏都能做，技术栈覆盖 React、Tailwind CSS、Three.js、GSAP、Motion 和纯 HTML。Demo 由 <!-- M -->17<!-- /M --> 个 AI 大模型生成（Claude、GPT、Gemini、Grok、Kimi、GLM、MiniMax、DeepSeek），同一份前端提示词在不同模型手里的效果也能直接对比。
 
 <p align="center">
   <img src="assets/agent-demo.webp" width="100%" alt="AI 编程 Agent 使用 VibeFather Skill：用户要一个咖啡店网站，Agent 推荐三个带在线 Demo 的模板，一次问清信息，然后做出网站">
@@ -159,14 +159,14 @@ npx vibefather add interactive-science-explainer
 
 | 文件 | 内容 |
 |---|---|
-| `prompt.md` | 完整的建站提示词：技术栈、文件结构、页面、区块、写成 `[变量]` 的文案、配色、字体、间距、动效、素材和验收标准。就是生成在线 Demo 的那一份。 |
-| `DESIGN.md` | 单独的设计系统：颜色变量、字体排版、间距、圆角、组件、动效和该做 / 不该做的规则，适合给现有项目换皮。 |
+| `prompt.md` / `prompt.zh-CN.md` | 完整的建站提示词（中英 1:1 对应）：技术栈、文件结构、页面、区块、写成 `[变量]` 的文案、配色、字体、间距、动效、素材和验收标准。中文版可直接用于生成中文网站，英文原版即生成在线 Demo 的那一份。 |
+| `DESIGN.md` / `DESIGN.zh-CN.md` | 独立的设计系统与配色规范（中英双语全量免费）：颜色变量、字体排版、间距、圆角、组件、动效和该做 / 不该做的规则，适合给现有项目换皮。 |
 | 在线 Demo | 用同一份提示词做出的一个或多个网站，每个都标明生成它的 AI 模型和工具，桌面端、手机端都能预览。 |
 | 来源说明 | 模板的灵感来源作品、素材授权和生成模型。 |
 
 ## 模板展示
 
-下面是 <!-- T -->790+<!-- /T --> 个模板中的一部分，每张图都是 AI 编程工具按提示词真实做出来的 Demo。全部模板在 [vibefather.ai/zh/templates](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery)，所有提示词的 Markdown 版在 [awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites)（带中文参考译文）。
+下面是 <!-- T -->790+<!-- /T --> 个模板中的一部分，每张图都是 AI 编程工具按提示词真实做出来的 Demo。全部模板在 [vibefather.ai/zh/templates](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery)；本仓库 [`examples/`](examples/README.zh-CN.md) 内置了 **8 套精选免费模板的完整中文提示词与中文设计规范**，全量模板的 Markdown 版见 [awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/README.zh-CN.md)（全套含 `prompt.zh-CN.md` 与 `DESIGN.zh-CN.md`）。
 
 <!-- GALLERY:START -->
 <table>
@@ -177,6 +177,20 @@ npx vibefather add interactive-science-explainer
 <sub>A deep-blue aquarium site with drifting caustic light, zone exhibits, a feeding schedule and timed tickets.</sub><br>
 <sub>GLM-5.3 · DeepSeek V4.1 Flash · GLM-5.4 · <a href="https://vibefather.ai/templates/aquarium-exhibits-and-tickets-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/aquarium-exhibits-and-tickets-website/prompt.zh-CN.md">提示词</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/browser-ai-code-ide-studio/2c7af816-7965-402c-9037-38552af7d87a/webp.6a3754e947.webp" width="100%" alt="Browser AI Code IDE Studio：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Browser AI Code IDE Studio</a></b><br>
+<sub>Zero-backend runnable browser AI coding IDE: multi-file syntax editor, live preview sandbox, streaming AI inline green/red diffs, Cmd+K.</sub><br>
+<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/browser-ai-code-ide-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/browser-ai-code-ide-studio/prompt.zh-CN.md">提示词</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/2aa9d91f-dc29-4ccf-a87e-94cfdf444e4c/webp.2523a8dc13.webp" width="100%" alt="Cinematic Scroll Product Story：vibe coding 网站模板，在线 Demo 由 GLM-5.4、Gemini 4 Neon、Claude Opus 5.5、Claude Sonnet 5.5、Kimi K3.1 Pro、MiniMax M4、GPT-6.2 Sol、GPT-6.3 Astra、DeepSeek V4.1 Flash 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Cinematic Scroll Product Story</a></b><br>
+<sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub><br>
+<sub>GLM-5.4 · Gemini 4 Neon · Claude Opus 5.5 · Claude Sonnet 5.5 · Kimi K3.1 Pro · MiniMax M4 · GPT-6.2 Sol · GPT-6.3 Astra · DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/cinematic-scroll-product-story/prompt.zh-CN.md">提示词</a></sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-electric-hypercar-showroom-film/e7c0d5bc-b74f-4ccc-bf16-7b2d25940359/webp.ca63f6fb82.webp" width="100%" alt="3D Electric Hypercar Showroom Film：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
 <b><a href="https://vibefather.ai/templates/3d-electric-hypercar-showroom-film?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Electric Hypercar Showroom Film</a></b><br>
@@ -189,14 +203,14 @@ npx vibefather add interactive-science-explainer
 <sub>An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.</sub><br>
 <sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-photo-gallery/prompt.zh-CN.md">提示词</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/film-storyboard-shotlist-studio/c09fd326-17ba-4438-8fea-aaf619b7e8a3/webp.7fb8adb840.webp" width="100%" alt="Film Storyboard Shotlist Studio：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra、MiniMax M4 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Film Storyboard Shotlist Studio</a></b><br>
+<sub>Commercial film storyboard, top-down camera/lighting blocking floorplan and interactive animatic shotlist studio with call-sheet PDF export.</sub><br>
+<sub>GPT-6.3 Astra · MiniMax M4 · <a href="https://vibefather.ai/templates/film-storyboard-shotlist-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/film-storyboard-shotlist-studio/prompt.zh-CN.md">提示词</a></sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-murano-glass-christmas-bauble-lab/9cd96684-af55-48bb-9a08-42aaded8afc2/webp.74eeb29525.webp" width="100%" alt="3D Murano Glass Christmas Bauble Lab：vibe coding 网站模板，在线 Demo 由 MiniMax M4、GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Murano Glass Christmas Bauble Lab</a></b><br>
-<sub>Venetian Murano glassblowing Three.js 3D Christmas ornament studio: sculpt silhouettes, swirl ruby/cobalt glass & 24K gold leaf, tap for.</sub><br>
-<sub>MiniMax M4 · GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-murano-glass-christmas-bauble-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-murano-glass-christmas-bauble-lab/prompt.zh-CN.md">提示词</a></sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/black-hole-interactive-explainer/e08ad67c-5e56-4f03-b4a3-5cd6879e1641/webp.4c5100d742.webp" width="100%" alt="Black Hole Interactive Explainer：vibe coding 网站模板，在线 Demo 由 GPT-6.2 Sol、Gemini 4 Neon 生成"></a><br>
 <b><a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Black Hole Interactive Explainer</a></b><br>
@@ -209,19 +223,19 @@ npx vibefather add interactive-science-explainer
 <sub>Interactive data warehouse DAG and column-level lineage studio with schema blast-radius simulator, live SQL CTEs, SLA/cost ops and.</sub><br>
 <sub>GLM-5.4 · <a href="https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/data-warehouse-dag-lineage-studio/prompt.zh-CN.md">提示词</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/webp.0caa7aa19f.webp" width="100%" alt="Y2K Chrome Fashion Drop Page：vibe coding 网站模板，在线 Demo 由 Gemini 4 Carbon、Claude Opus 5.5、Claude Sonnet 5.5 生成"></a><br>
 <b><a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Y2K Chrome Fashion Drop Page</a></b><br>
 <sub>A limited clothing drop page with a liquid-metal 3D wordmark, live countdown and sticker-slapped products.</sub><br>
 <sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/y2k-chrome-fashion-drop-page/prompt.zh-CN.md">提示词</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/2aa9d91f-dc29-4ccf-a87e-94cfdf444e4c/webp.2523a8dc13.webp" width="100%" alt="Cinematic Scroll Product Story：vibe coding 网站模板，在线 Demo 由 GLM-5.4、Gemini 4 Neon、Claude Opus 5.5、Claude Sonnet 5.5、Kimi K3.1 Pro、MiniMax M4、GPT-6.2 Sol、GPT-6.3 Astra、DeepSeek V4.1 Flash 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Cinematic Scroll Product Story</a></b><br>
-<sub>A film-style scroll story for a hardware launch: pinned scenes, typed captions, counting specs and preorder.</sub><br>
-<sub>GLM-5.4 · Gemini 4 Neon · Claude Opus 5.5 · Claude Sonnet 5.5 · Kimi K3.1 Pro · MiniMax M4 · GPT-6.2 Sol · GPT-6.3 Astra · DeepSeek V4.1 Flash · <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/cinematic-scroll-product-story/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Kinetic Lyric Quote Reel Studio</a></b><br>
+<sub>Beat-synced kinetic typography lyric & spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/kinetic-lyric-quote-reel-studio/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/hot-air-balloon-rides-website/df560261-d0e6-4351-acab-f8d7c719fae6/webp.e64850fbca.webp" width="100%" alt="Hot Air Balloon Rides Website：vibe coding 网站模板，在线 Demo 由 DeepSeek V4.1 Flash、GLM-5.3、Gemini 4 Neon 生成"></a><br>
@@ -229,25 +243,11 @@ npx vibefather add interactive-science-explainer
 <sub>A dawn-soft balloon ride site with a flight timeline, packages, gift vouchers, and a saved booking request.</sub><br>
 <sub>DeepSeek V4.1 Flash · GLM-5.3 · Gemini 4 Neon · <a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/hot-air-balloon-rides-website/prompt.zh-CN.md">提示词</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/nonlinear-browser-video-editor-nle-lab/7285153f-60c1-4719-b27f-57b18ff590f1/webp.a9cd868db5.webp" width="100%" alt="Nonlinear Browser Video Editor NLE Lab：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Nonlinear Browser Video Editor NLE Lab</a></b><br>
-<sub>True multi-track browser NLE video editor with razor split, trim, 6 transitions, LUT color grading, live RGB Parade scopes, audio mixer.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/nonlinear-browser-video-editor-nle-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/nonlinear-browser-video-editor-nle-lab/prompt.zh-CN.md">提示词</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/webp.be89286092.webp" width="100%" alt="Interactive 3D Globe Travel Journal：vibe coding 网站模板，在线 Demo 由 Gemini 4 Neon、Claude Opus 5.5、GLM-5.4、MiniMax M4、DeepSeek V4.1 Flash、Kimi K3.1 Pro、GPT-6.2 Sol、Claude Sonnet 5.5 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Interactive 3D Globe Travel Journal</a></b><br>
-<sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub><br>
-<sub>Gemini 4 Neon · Claude Opus 5.5 · GLM-5.4 · MiniMax M4 · DeepSeek V4.1 Flash · Kimi K3.1 Pro · GPT-6.2 Sol · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/interactive-3d-globe-travel-journal/prompt.zh-CN.md">提示词</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Kinetic Lyric Quote Reel Studio</a></b><br>
-<sub>Beat-synced kinetic typography lyric & spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/kinetic-lyric-quote-reel-studio/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/webgl-video-transitions-shader-lab/ac56646f-d244-4ca8-93b3-e640e9ba0d70/webp.95c09b8a96.webp" width="100%" alt="WebGL Video Transitions Shader Lab：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">WebGL Video Transitions Shader Lab</a></b><br>
+<sub>Pro 16-transition WebGL2 optical video wipe lab with live A/B motion clips, draggable Bezier easing, whoosh audio and GLSL/WebM export.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/webgl-video-transitions-shader-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/webgl-video-transitions-shader-lab/prompt.zh-CN.md">提示词</a></sub>
 </td>
 </tr>
 </table>
@@ -260,7 +260,7 @@ npx vibefather add interactive-science-explainer
 很多模板有两个以上模型用完全相同的提示词做出的 Demo，可以并排比较 Claude、GPT、Gemini、Grok、Kimi、GLM、MiniMax、DeepSeek 在真实前端任务上的表现。同一个模板一凑齐两个模型的案例，对比页就会自动生成。
 
 <!-- MODELS:START -->
-**最新上线模型：** [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>153</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [Gemini 4 Neon](https://vibefather.ai/zh/models/gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>376</sub> · [全部 16 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
+**最新上线模型：** [Claude Opus 5.6](https://vibefather.ai/zh/models/claude-opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>153</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [全部 17 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
 <!-- MODELS:END -->
 
 <p align="center">
@@ -277,8 +277,8 @@ npx vibefather add interactive-science-explainer
 |---|---|
 | `search_templates` | 按关键词和标签（`landing-page`、`dark`、`threejs`、`restaurant`…）搜索模板，返回 slug、名称、一句话介绍、标签、技术栈和页面链接。 |
 | `get_template` | 单个模板的详情：介绍、技术栈、标签、灵感来源、每个在线 Demo 及生成它的模型、预览图。 |
-| `get_prompt` | 完整的 `prompt.md`，严格照做并替换 `[变量]`。Pro 模板默认返回需求简介、技术栈和变量，携带 Pro 或已解锁账号令牌可获取完整提示词。 |
-| `get_design_md` | 模板的 `DESIGN.md`，用来给现有项目换上这套设计。 |
+| `get_prompt` | 完整的 `prompt.md`（支持传 `lang: "zh"` 直接获取简体中文提示词），严格照做并替换 `[变量]`。Pro 模板默认返回需求简介、技术栈和变量，携带 Pro 或已解锁账号令牌可获取完整中英文提示词。 |
+| `get_design_md` | 模板的 `DESIGN.md`（支持传 `lang: "zh"` 获取简体中文配色与设计规范），用来给现有项目换上这套设计。 |
 | `list_tags` | 按维度（类型、用途、人群、风格、动效、技术栈、行业）分组的全部标签和数量。 |
 | `get_source` | 携带个人 API 令牌时，为 Pro 会员或已解锁模板返回 5 分钟有效的工程化源码包下载链接。 |
 
@@ -318,8 +318,9 @@ curl -s https://vibefather.ai/skill.md -o ~/.claude/skills/vibefather/SKILL.md
 
 ```bash
 npx vibefather search "dark saas"                     # 搜索模板
-npx vibefather add <slug>                             # 写入 vibefather/<slug>/prompt.md + DESIGN.md
-npx vibefather add <slug> --design-only               # 只要设计系统
+npx vibefather add <slug> --lang zh                   # 写入简体中文 prompt.zh-CN.md + DESIGN.zh-CN.md
+npx vibefather add <slug>                             # 写入英文原版 prompt.md + DESIGN.md（--lang both 同时拉取双语）
+npx vibefather add <slug> --design-only               # 只要设计系统（可配 --lang zh）
 npx vibefather add <slug> --dir ./design              # 指定目录
 npx vibefather open <slug>                            # 打开在线 Demo 页
 npx vibefather login <vf_live_token>                  # 可选：绑定 vibefather.ai/zh/account 的个人 API 令牌
@@ -339,8 +340,9 @@ npx vibefather mcp                                    # 打印各工具的 MCP �
 ```bash
 curl -s "https://vibefather.ai/api/v1/templates?q=portfolio&tags=dark&limit=5"   # 搜索（JSON）
 curl -s https://vibefather.ai/api/v1/templates/3d-photo-gallery                   # 单个模板（JSON）
-curl -s https://vibefather.ai/templates/3d-photo-gallery.md                       # 它的提示词（Markdown）
-curl -s https://vibefather.ai/api/v1/templates/3d-photo-gallery/design            # 它的 DESIGN.md
+curl -s https://vibefather.ai/zh/templates/3d-photo-gallery.md                    # 简体中文提示词 + 设计规范（Markdown）
+curl -s https://vibefather.ai/templates/3d-photo-gallery.md                       # 英文原版提示词（Markdown）
+curl -s "https://vibefather.ai/api/v1/templates/3d-photo-gallery/design?lang=zh"  # 简体中文 DESIGN.zh-CN.md
 ```
 
 给大模型和爬虫看的：[`llms.txt`](https://vibefather.ai/llms.txt)、[`llms-full.txt`](https://vibefather.ai/llms-full.txt)、[`skill.md`](https://vibefather.ai/skill.md)。全部接口和参数：[docs/api.md](docs/api.md)。
