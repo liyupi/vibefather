@@ -1,7 +1,7 @@
 {
   "name": "vibefather",
-  "version": "0.1.5",
-  "description": "Vibe coding website templates for AI coding agents: search 340+ original templates with live demos, add prompt.md and DESIGN.md to your project, or sign in with a personal API token for dedicated rate limits, unlocked templates, and Pro Build Kit zips in Claude Code, Codex, Cursor, Copilot and Gemini CLI.",
+  "version": "0.1.6",
+  "description": "Vibe coding website templates for AI coding agents: search 790+ original templates with live demos, add English or Simplified Chinese prompt.md / prompt.zh-CN.md and DESIGN.md / DESIGN.zh-CN.md (--lang zh|both), or sign in with a personal API token for dedicated rate limits, unlocked templates, and Pro Build Kit zips in Claude Code, Codex, Cursor, Copilot and Gemini CLI.",
   "homepage": "https://vibefather.ai/ai",
   "repository": {
     "type": "git",
