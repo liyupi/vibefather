@@ -1,6 +1,6 @@
 # 精选简体中文提示词与设计规范示例
 
-以下 7 套免费开源网站模板均节选自 [VibeFather 中文站](https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples)，每套都包含与英文原版 1:1 对应的完整**简体中文提示词（`prompt.zh-CN.md`）**与**简体中文设计系统/配色规范（`DESIGN.zh-CN.md`）**，可直接复制到 Cursor、Claude Code、Codex、Trae、Qoder 等 AI 编程工具中生成高质量中文网站。
+以下 8 套免费开源网站模板均节选自 [VibeFather 中文站](https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples)，每套都包含与英文原版 1:1 对应的完整**简体中文提示词（`prompt.zh-CN.md`）**与**简体中文设计系统/配色规范（`DESIGN.zh-CN.md`）**，可直接复制到 Cursor、Claude Code、Codex、Trae、Qoder 等 AI 编程工具中生成高质量中文网站。
 
 | 模板名称 | 类别 | 中文 Markdown 文件 | 在线体验 |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | **咖啡店网站** | 本地商业官网 | [中文提示词](coffee-shop-website/prompt.zh-CN.md) · [中文设计规范](coffee-shop-website/DESIGN.zh-CN.md) | [在线 Demo](https://vibefather.ai/zh/templates/coffee-shop-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples) |
 | **编辑风格餐厅网站** | 餐饮品牌站 | [中文提示词](editorial-restaurant-website/prompt.zh-CN.md) · [中文设计规范](editorial-restaurant-website/DESIGN.zh-CN.md) | [在线 Demo](https://vibefather.ai/zh/templates/editorial-restaurant-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples) |
 | **3D 花园种植玩具** | 互动 3D 玩具 | [中文提示词](3d-flower-garden-toy/prompt.zh-CN.md) · [中文设计规范](3d-flower-garden-toy/DESIGN.zh-CN.md) | [在线 Demo](https://vibefather.ai/zh/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples) |
+| **3D 动物细胞讲解** | 交互式科普 | [中文提示词](3d-animal-cell-explainer/prompt.zh-CN.md) · [中文设计规范](3d-animal-cell-explainer/DESIGN.zh-CN.md) | [在线 Demo](https://vibefather.ai/zh/templates/3d-animal-cell-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=examples) |
 
 ## 命令行一键拉取中文版
 
