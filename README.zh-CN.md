@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta"><b>▶ 在线浏览 <!-- S -->1720+<!-- /S --> 个 Demo</b></a> &nbsp;·&nbsp;
+  <a href="https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta"><b>▶ 在线浏览 <!-- S -->1730+<!-- /S --> 个 Demo</b></a> &nbsp;·&nbsp;
   <a href="#快速开始">快速开始</a> &nbsp;·&nbsp;
   <a href="#mcp-服务">MCP 服务</a> &nbsp;·&nbsp;
   <a href="#cli">CLI</a> &nbsp;·&nbsp;
@@ -204,10 +204,10 @@ npx vibefather add interactive-science-explainer
 <sub>GPT-6.2 Sol · Gemini 4 Neon · <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/black-hole-interactive-explainer/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-cnc-g-code-toolpath-simulator/fd776158-7de1-4619-b81b-f97011ccdc24/webp.e13a627422.webp" width="100%" alt="3D CNC G-Code Toolpath Simulator：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra、GLM-5.4 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D CNC G-Code Toolpath Simulator</a></b><br>
-<sub>Three.js 3D CNC milling and 3D-print G-code simulator with live G0/G1/G2/G3 parser, animated spindle, pass scrubbing and cycle-time.</sub><br>
-<sub>GPT-6.3 Astra · GLM-5.4 · <a href="https://vibefather.ai/templates/3d-cnc-g-code-toolpath-simulator?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-cnc-g-code-toolpath-simulator/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/data-warehouse-dag-lineage-studio/e274b478-f5af-4ff8-98c6-0c687375b445/webp.2e99326b06.webp" width="100%" alt="Data Warehouse DAG Lineage Studio：vibe coding 网站模板，在线 Demo 由 GLM-5.4 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Data Warehouse DAG Lineage Studio</a></b><br>
+<sub>Interactive data warehouse DAG and column-level lineage studio with schema blast-radius simulator, live SQL CTEs, SLA/cost ops and.</sub><br>
+<sub>GLM-5.4 · <a href="https://vibefather.ai/templates/data-warehouse-dag-lineage-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/data-warehouse-dag-lineage-studio/prompt.zh-CN.md">提示词</a></sub>
 </td>
 </tr>
 <tr>
@@ -244,10 +244,10 @@ npx vibefather add interactive-science-explainer
 <sub>Gemini 4 Neon · Claude Opus 5.5 · GLM-5.4 · MiniMax M4 · DeepSeek V4.1 Flash · Kimi K3.1 Pro · GPT-6.2 Sol · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/interactive-3d-globe-travel-journal/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/feature-release-changelog-video-lab/0f48b0d4-2284-4bb2-9b29-e4f3d4d594da/webp.1979790740.webp" width="100%" alt="Feature Release Changelog Video Lab：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Feature Release Changelog Video Lab</a></b><br>
-<sub>SaaS & AI feature launch trailer studio combining animated CLI typing, speed benchmark races, 3D UI reveals, mechanical SFX and WebM export.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/feature-release-changelog-video-lab?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/feature-release-changelog-video-lab/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/kinetic-lyric-quote-reel-studio/8377f703-680b-444b-a0be-0617778228dc/webp.128721a6c7.webp" width="100%" alt="Kinetic Lyric Quote Reel Studio：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Kinetic Lyric Quote Reel Studio</a></b><br>
+<sub>Beat-synced kinetic typography lyric & spoken-quote video studio with 6 word choreographies, 6 editorial aesthetics, BPM synth and WebM.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/kinetic-lyric-quote-reel-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/kinetic-lyric-quote-reel-studio/prompt.zh-CN.md">提示词</a></sub>
 </td>
 </tr>
 </table>
@@ -260,7 +260,7 @@ npx vibefather add interactive-science-explainer
 很多模板有两个以上模型用完全相同的提示词做出的 Demo，可以并排比较 Claude、GPT、Gemini、Grok、Kimi、GLM、MiniMax、DeepSeek 在真实前端任务上的表现。同一个模板一凑齐两个模型的案例，对比页就会自动生成。
 
 <!-- MODELS:START -->
-**最新上线模型：** [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>152</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>144</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>36</sub> · [Gemini 4 Neon](https://vibefather.ai/zh/models/gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>376</sub> · [全部 16 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
+**最新上线模型：** [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>153</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [Gemini 4 Neon](https://vibefather.ai/zh/models/gemini-4-neon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>376</sub> · [全部 16 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
 <!-- MODELS:END -->
 
 <p align="center">
