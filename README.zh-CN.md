@@ -36,7 +36,7 @@
 </p>
 
 <!-- SEASONAL:START -->
-> 🎄 **圣诞互动礼物特辑：** [已上线 37 套原创 3D 圣诞互动礼物与电子贺卡网站模板](https://vibefather.ai/zh/christmas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=seasonal) — 在线试玩拆礼、定制专属 `#gift=` 祝福链接与 60fps 视频导出。
+
 <!-- SEASONAL:END -->
 
 **VibeFather** 是一个专为 AI 编程工具打造的原创 **vibe coding 网站模板库**。每个模板都配有在线 Demo、生成这个 Demo 用的原版提示词（`prompt.md`，你的内容写成 `[变量]`）和一份独立的设计系统（`DESIGN.md`）。这个仓库放的是把整个模板库接进 AI 编程工具的开源组件：**VibeFather Agent Skill**、**远程 MCP 服务**的描述文件，以及命令行工具 **`vibefather` CLI**。

@@ -36,7 +36,7 @@
 </p>
 
 <!-- SEASONAL:START -->
-> 🎄 **Christmas Special:** [37 interactive 3D Christmas gift & holiday website templates](https://vibefather.ai/christmas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=seasonal) — 3D gift boxes, wax-seal cards, advent calendars & crystal music boxes with live demos, prompts & source code.
+
 <!-- SEASONAL:END -->
 
 **VibeFather** is a library of original **vibe coding website templates** built for AI coding agents. Every template comes with a live demo, the exact build prompt that produced it (`prompt.md`, with your content as `[VARIABLES]`) and a standalone design system (`DESIGN.md`). This repository holds the open-source integrations that put the whole library inside your AI coding tool: the **VibeFather Agent Skill**, the **remote MCP server** descriptor, and the **`vibefather` CLI**.
