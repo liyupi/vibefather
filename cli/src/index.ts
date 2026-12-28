@@ -65,7 +65,7 @@ async function getText(url: string, token: string | null = null): Promise<{ text
   return { text: await res.text(), access: res.headers.get("x-vibefather-access") };
 }
 
-type Item = { slug: string; title?: string; name: string; descriptor: string; tagline: string; stack: string; url: string };
+type Item = { slug: string; title?: string; name: string; descriptor: string; tagline: string; assetKind?: string; stack: string; url: string };
 type WhoAmI = {
   email: string;
   name: string;
@@ -80,17 +80,23 @@ type WhoAmI = {
 
 async function search() {
   const q = args.join(" ");
+  const kindRaw = flags.get("kind");
+  const kind = kindRaw === "site" || kindRaw === "component" || kindRaw === "motion" ? kindRaw : undefined;
   const token = await readToken();
+  const params = new URLSearchParams({ limit: "20" });
+  if (q) params.set("q", q);
+  if (kind) params.set("kind", kind);
   const { templates } = await getJson<{ templates: Item[] }>(
-    `${API}/api/v1/templates?limit=20${q ? `&q=${encodeURIComponent(q)}` : ""}`,
+    `${API}/api/v1/templates?${params}`,
     token,
   );
   if (!templates.length) return console.log("No templates matched.");
   for (const t of templates) {
-    console.log(`${bold(t.slug.padEnd(28))} ${t.title ?? `${t.name} — ${t.descriptor}`}`);
+    const tag = t.assetKind && t.assetKind !== "site" ? dim(` [${t.assetKind}]`) : "";
+    console.log(`${bold(t.slug.padEnd(28))} ${t.title ?? `${t.name} — ${t.descriptor}`}${tag}`);
     console.log(`${" ".repeat(29)}${dim(t.stack)}`);
   }
-  console.log(dim(`\nAdd one: npx vibefather add <slug>`));
+  console.log(dim(`\nAdd one: npx vibefather add <slug>  (or npx shadcn@latest add ${API}/r/<slug>.json)`));
 }
 
 async function add() {
