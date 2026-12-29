@@ -73,6 +73,12 @@ function renderModels(models, lang) {
 
 function renderSeasonal(seasonal, lang) {
   if (!seasonal || !seasonal.count) return "";
+  if (seasonal.id === "new-year") {
+    if (lang === "zh") {
+      return `> \ud83c\udf86 **\u5143\u65e6\u8de8\u5e74\u4e0e\u5f00\u5e74\u7279\u8f91\uff1a** [\u5df2\u4e0a\u7ebf ${seasonal.count} \u5957\u539f\u521b 3D \u8de8\u5e74\u70df\u82b1\u3001\u65b0\u5e74\u4e92\u52a8\u793c\u7269\u3001\u5e74\u5ea6\u603b\u7ed3\u4e0e\u5e74\u4f1a\u5927\u5c4f\u6a21\u677f](${seasonal.urlZh}?${UTM}seasonal) \u2014 \u652f\u6301\u514d\u8d39\u5728\u7ebf\u8bd5\u73a9\u3001\u5b9a\u5236\u5206\u4eab\u94fe\u63a5\u4e0e\u5b8c\u6574\u6e90\u7801\u4e0b\u8f7d\u3002`;
+    }
+    return `> \ud83c\udf86 **New Year Special:** [${seasonal.count} interactive 3D New Year fireworks, Year Wrapped & kickoff website templates](${seasonal.urlEn}?${UTM}seasonal) \u2014 3D city countdowns, digital gifts, gala stages & Q1 planners with live demos, prompts & source code.`;
+  }
   if (lang === "zh") {
     return `> \ud83c\udf84 **\u5723\u8bde\u4e92\u52a8\u793c\u7269\u7279\u8f91\uff1a** [\u5df2\u4e0a\u7ebf ${seasonal.count} \u5957\u539f\u521b 3D \u5723\u8bde\u4e92\u52a8\u793c\u7269\u4e0e\u7535\u5b50\u8d3a\u5361\u7f51\u7ad9\u6a21\u677f](${seasonal.urlZh}?${UTM}seasonal) \u2014 \u5728\u7ebf\u8bd5\u73a9\u62c6\u793c\u3001\u5b9a\u5236\u4e13\u5c5e \`#gift=\` \u795d\u798f\u94fe\u63a5\u4e0e 60fps \u89c6\u9891\u5bfc\u51fa\u3002`;
   }

@@ -12,7 +12,7 @@
 
 <p align="center">
   <b>给 AI 编程 Agent 用的 vibe coding 网站模板库：Agent Skill + 远程 MCP 服务 + CLI。</b><br>
-  让 Claude Code、Codex、Cursor、GitHub Copilot、Gemini CLI 直接调用 <!-- T -->980+<!-- /T --> 个原创网站模板，每个都有在线 Demo。<br>
+  让 Claude Code、Codex、Cursor、GitHub Copilot、Gemini CLI 直接调用 <!-- T -->1000+<!-- /T --> 个原创网站模板，每个都有在线 Demo。<br>
   说一句想做什么网站，AI 自己挑模板、一次问清你的信息，再按 Demo 背后的原版提示词做出同款。
 </p>
 
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta"><b>▶ 在线浏览 <!-- S -->1950+<!-- /S --> 个 Demo</b></a> &nbsp;·&nbsp;
+  <a href="https://vibefather.ai/zh?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta"><b>▶ 在线浏览 <!-- S -->1970+<!-- /S --> 个 Demo</b></a> &nbsp;·&nbsp;
   <a href="https://vibefather.ai/zh/components?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta">精致 UI 组件库</a> &nbsp;·&nbsp;
   <a href="https://vibefather.ai/zh/motion?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta">60fps 交互动效</a> &nbsp;·&nbsp;
   <a href="https://vibefather.ai/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=top-cta">80 大设计风格 (DESIGN.md)</a> &nbsp;·&nbsp;
@@ -37,7 +37,7 @@
 </p>
 
 <!-- SEASONAL:START -->
-
+> 🎆 **元旦跨年与开年特辑：** [已上线 20 套原创 3D 跨年烟花、新年互动礼物、年度总结与年会大屏模板](https://vibefather.ai/zh/new-year?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=seasonal) — 支持免费在线试玩、定制分享链接与完整源码下载。
 <!-- SEASONAL:END -->
 
 **VibeFather**（唯一官网 `https://vibefather.ai` · 中文版 `https://vibefather.ai/zh`）是一个专为 AI 编程工具打造的原创 **vibe coding 可组合外部资产库**，现已覆盖全站原创网站模板、**[精致 UI 组件库](https://vibefather.ai/zh/components?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=intro)**（兼容 `shadcn/ui` Registry）、**[60fps 交互动效与视频特效](https://vibefather.ai/zh/motion?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=intro)**（支持无水印 WebM/PNG、HyperFrames 与 Remotion）以及 **[80 大设计风格与 DESIGN.md 中心](https://vibefather.ai/zh/styles?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=intro)**（全部免费导出 DESIGN.md、W3C DTCG JSON、Tailwind v4 与 shadcn 主题），并附 **[Vibe Learning 免费交互式 AI 编程教程](https://vibefather.ai/zh/learn?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=intro)**。每个模板都配有在线 Demo、生成这个 Demo 用的原版提示词（`prompt.md` + 1:1 中文 `prompt.zh-CN.md`，你的内容写成 `[变量]`）和独立的设计系统（`DESIGN.md`）。这个仓库放的是把整个资产库接进 AI 编程工具的开源组件：**VibeFather Agent Skill**、**远程 MCP 服务**的描述文件，以及命令行工具 **`vibefather` CLI**。
@@ -66,7 +66,7 @@
 ## 为什么用 VibeFather
 
 - **验证过的提示词，不是提示词灵感。** 每个在线 Demo 都是严格按公开的 `prompt.md` 生成的，没有手工加料。照着提示词做，就能得到几乎一样的网站，只是换成你自己的文案、图片和品牌。
-- **让 AI 自己逛模板库。** 装好 Skill 或接上 MCP，Claude Code、Codex、Cursor 就能按类型、风格、动效、技术栈、行业搜索 <!-- T -->980+<!-- /T --> 个模板，打开 Demo、读提示词、直接开做，不用在浏览器和编辑器之间来回复制粘贴。
+- **让 AI 自己逛模板库。** 装好 Skill 或接上 MCP，Claude Code、Codex、Cursor 就能按类型、风格、动效、技术栈、行业搜索 <!-- T -->1000+<!-- /T --> 个模板，打开 Demo、读提示词、直接开做，不用在浏览器和编辑器之间来回复制粘贴。
 - **可复用的设计系统。** 每个模板都带 `DESIGN.md`：颜色变量、字号层级、间距、组件和动效规则。可以只把它套到你现有的项目上，之后每次改动都保持同一套风格。
 - **真实的前端技术栈。** Vite、React、TypeScript、Tailwind CSS、Three.js、GSAP、Motion、Lenis 和纯 HTML/CSS。每个 Demo 都是静态网站，上线前都在桌面端和手机端检查过。
 - **全部原创。** 所有模板和 Demo 都是用我们自己的提示词由 AI 生成的。每个模板页都注明灵感来源，图片是 AI 生成或开放授权的素材，只用开源字体和开源组件。
@@ -167,7 +167,7 @@ npx vibefather add interactive-science-explainer
 
 ## 模板展示
 
-下面是 <!-- T -->980+<!-- /T --> 个模板中的一部分，每张图都是 AI 编程工具按提示词真实做出来的 Demo。全部模板在 [vibefather.ai/zh/templates](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery)；本仓库 [`examples/`](examples/README.zh-CN.md) 内置了 **8 套精选免费模板的完整中文提示词与中文设计规范**，全量模板的 Markdown 版见 [awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/README.zh-CN.md)（全套含 `prompt.zh-CN.md` 与 `DESIGN.zh-CN.md`）。
+下面是 <!-- T -->1000+<!-- /T --> 个模板中的一部分，每张图都是 AI 编程工具按提示词真实做出来的 Demo。全部模板在 [vibefather.ai/zh/templates](https://vibefather.ai/zh/templates?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery)；本仓库 [`examples/`](examples/README.zh-CN.md) 内置了 **8 套精选免费模板的完整中文提示词与中文设计规范**，全量模板的 Markdown 版见 [awesome-vibe-coding-websites](https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/README.zh-CN.md)（全套含 `prompt.zh-CN.md` 与 `DESIGN.zh-CN.md`）。
 
 <!-- GALLERY:START -->
 <table>
@@ -179,30 +179,10 @@ npx vibefather add interactive-science-explainer
 <sub>DeepSeek V4.1 Flash · Gemini 4 Neon · Kimi K3.1 Pro · <a href="https://vibefather.ai/templates/3d-flower-garden-toy?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-flower-garden-toy/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/mobile-card-flip-cvv-wallet-tile?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/mobile-card-flip-cvv-wallet-tile/e90c34ba-b084-46fa-8811-43b1f1a63faf/webp.9f2c27d692.webp" width="100%" alt="Mobile Card Flip CVV Wallet Tile：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/mobile-card-flip-cvv-wallet-tile?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Mobile Card Flip CVV Wallet Tile</a></b><br>
-<sub>Zero-chrome luxury obsidian 3D flip virtual metal card with holographic glare, CVV reveal, freeze frost, and copy chip.</sub><br>
-<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/mobile-card-flip-cvv-wallet-tile?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/mobile-card-flip-cvv-wallet-tile/prompt.zh-CN.md">提示词</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-photo-gallery/dc09a434-d7f5-413a-b789-1f40dd8a8342/webp.0d8448df86.webp" width="100%" alt="3D Photo Gallery：vibe coding 网站模板，在线 Demo 由 Gemini 4 Carbon、Claude Opus 5.5、Claude Sonnet 5.5 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Photo Gallery</a></b><br>
-<sub>An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.</sub><br>
-<sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-photo-gallery/prompt.zh-CN.md">提示词</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/ai-voice-agent-call-center-saas/f5b5cb33-78d9-4a14-a0ee-59520a8236e8/webp.7161987271.webp" width="100%" alt="AI Voice Agent Call Center SaaS：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">AI Voice Agent Call Center SaaS</a></b><br>
-<sub>Precision dark SaaS flagship for VoxRelay AI with live call-flow node simulator, sub-300ms latency waveform & pricing slider.</sub><br>
-<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/ai-voice-agent-call-center-saas/prompt.zh-CN.md">提示词</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.ca048643a3.webp" width="100%" alt="3D Holiday Tree & Ornament Studio：vibe coding 网站模板，在线 Demo 由 GLM-5.4、GPT-6.3 Astra 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Holiday Tree & Ornament Studio</a></b><br>
-<sub>Interactive 3D Christmas tree decorating atelier with click-to-hang glass baubles, wish tags, unwrappable gifts under the tree and 360°.</sub><br>
-<sub>GLM-5.4 · GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-holiday-tree-ornament-studio/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/countdown-3-2-1-cinema-leader-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/countdown-3-2-1-cinema-leader-fx/854d87e9-1f0b-47ef-bcfa-45fc66e21ec0/webp.dacf12ac21.webp" width="100%" alt="Countdown 3-2-1 Cinema Leader FX：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/countdown-3-2-1-cinema-leader-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Countdown 3-2-1 Cinema Leader FX</a></b><br>
+<sub>60fps modern monochrome 3-2-1 cinema countdown opener with radar sweep, shutter headline reveal & alpha WebM.</sub><br>
+<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/countdown-3-2-1-cinema-leader-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/countdown-3-2-1-cinema-leader-fx/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/cinematic-scroll-product-story?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/cinematic-scroll-product-story/8020d1e6-549e-414d-9653-4d23bdd20a60/webp.66b777dc8b.webp" width="100%" alt="Cinematic Scroll Product Story：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.5、Claude Sonnet 5.5、Kimi K3.1 Pro、Claude Opus 5.6、DeepSeek V4.1 Flash、GLM-5.4、Gemini 4 Neon、MiniMax M4、GPT-6.2 Sol、GPT-6.3 Astra 生成"></a><br>
@@ -213,10 +193,30 @@ npx vibefather add interactive-science-explainer
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/black-hole-interactive-explainer/e08ad67c-5e56-4f03-b4a3-5cd6879e1641/webp.4c5100d742.webp" width="100%" alt="Black Hole Interactive Explainer：vibe coding 网站模板，在线 Demo 由 GPT-6.2 Sol、Gemini 4 Neon 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Black Hole Interactive Explainer</a></b><br>
-<sub>Orbit a real-time ray-marched black hole with gravitational lensing, then explore event horizons, time dilation clocks, and cosmic scales.</sub><br>
-<sub>GPT-6.2 Sol · Gemini 4 Neon · <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/black-hole-interactive-explainer/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/ai-voice-agent-call-center-saas/f5b5cb33-78d9-4a14-a0ee-59520a8236e8/webp.7161987271.webp" width="100%" alt="AI Voice Agent Call Center SaaS：vibe coding 网站模板，在线 Demo 由 GPT-6.3 Astra 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">AI Voice Agent Call Center SaaS</a></b><br>
+<sub>Precision dark SaaS flagship for VoxRelay AI with live call-flow node simulator, sub-300ms latency waveform & pricing slider.</sub><br>
+<sub>GPT-6.3 Astra · <a href="https://vibefather.ai/templates/ai-voice-agent-call-center-saas?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/ai-voice-agent-call-center-saas/prompt.zh-CN.md">提示词</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-photo-gallery/dc09a434-d7f5-413a-b789-1f40dd8a8342/webp.0d8448df86.webp" width="100%" alt="3D Photo Gallery：vibe coding 网站模板，在线 Demo 由 Gemini 4 Carbon、Claude Opus 5.5、Claude Sonnet 5.5 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Photo Gallery</a></b><br>
+<sub>An endless 3D corridor of framed photographs you walk through, with rooms, a lightbox and full credits.</sub><br>
+<sub>Gemini 4 Carbon · Claude Opus 5.5 · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/3d-photo-gallery?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-photo-gallery/prompt.zh-CN.md">提示词</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-floorplan-interior-studio/79489f6d-928d-4fb2-a96a-354db414c3bb/webp.607c5ae0c4.webp" width="100%" alt="3D Floorplan & Interior Studio：vibe coding 网站模板，在线 Demo 由 MiniMax M4、Claude Opus 5.6、GPT-6.3 Astra、Claude Fable 5.2 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Floorplan & Interior Studio</a></b><br>
+<sub>Dual-synchronized 2D CAD floorplan editor and Three.js 3D interior walkthrough studio with solar shadows, BOM and SVG/PNG export.</sub><br>
+<sub>MiniMax M4 · Claude Opus 5.6 · GPT-6.3 Astra · Claude Fable 5.2 · <a href="https://vibefather.ai/templates/3d-floorplan-interior-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-floorplan-interior-studio/prompt.zh-CN.md">提示词</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-holiday-tree-ornament-studio/38be69db-b97d-4aa0-a0e7-2dd25a80cfd7/webp.ca048643a3.webp" width="100%" alt="3D Holiday Tree & Ornament Studio：vibe coding 网站模板，在线 Demo 由 GLM-5.4、GPT-6.3 Astra 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Holiday Tree & Ornament Studio</a></b><br>
+<sub>Interactive 3D Christmas tree decorating atelier with click-to-hang glass baubles, wish tags, unwrappable gifts under the tree and 360°.</sub><br>
+<sub>GLM-5.4 · GPT-6.3 Astra · <a href="https://vibefather.ai/templates/3d-holiday-tree-ornament-studio?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-holiday-tree-ornament-studio/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vibefather.ai/templates/aquarium-exhibits-and-tickets-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/aquarium-exhibits-and-tickets-website/6daee0bb-3e30-46a2-b6af-73c69965aa0b/webp.6b87614b5d.webp" width="100%" alt="Aquarium Exhibits and Tickets Website：vibe coding 网站模板，在线 Demo 由 GLM-5.3、DeepSeek V4.1 Flash、GLM-5.4 生成"></a><br>
@@ -225,30 +225,30 @@ npx vibefather add interactive-science-explainer
 <sub>GLM-5.3 · DeepSeek V4.1 Flash · GLM-5.4 · <a href="https://vibefather.ai/templates/aquarium-exhibits-and-tickets-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/aquarium-exhibits-and-tickets-website/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/hot-air-balloon-rides-website/df560261-d0e6-4351-acab-f8d7c719fae6/webp.e64850fbca.webp" width="100%" alt="Hot Air Balloon Rides Website：vibe coding 网站模板，在线 Demo 由 DeepSeek V4.1 Flash、Gemini 4 Neon、GLM-5.3 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Hot Air Balloon Rides Website</a></b><br>
-<sub>A dawn-soft balloon ride site with a flight timeline, packages, gift vouchers, and a saved booking request.</sub><br>
-<sub>DeepSeek V4.1 Flash · Gemini 4 Neon · GLM-5.3 · <a href="https://vibefather.ai/templates/hot-air-balloon-rides-website?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/hot-air-balloon-rides-website/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/black-hole-interactive-explainer/e08ad67c-5e56-4f03-b4a3-5cd6879e1641/webp.4c5100d742.webp" width="100%" alt="Black Hole Interactive Explainer：vibe coding 网站模板，在线 Demo 由 GPT-6.2 Sol、Gemini 4 Neon 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Black Hole Interactive Explainer</a></b><br>
+<sub>Orbit a real-time ray-marched black hole with gravitational lensing, then explore event horizons, time dilation clocks, and cosmic scales.</sub><br>
+<sub>GPT-6.2 Sol · Gemini 4 Neon · <a href="https://vibefather.ai/templates/black-hole-interactive-explainer?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/black-hole-interactive-explainer/prompt.zh-CN.md">提示词</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-bespoke-ceramic-lamp-lighting-store?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-bespoke-ceramic-lamp-lighting-store/4a7e111d-197e-4ef2-8e30-555b70f0b158/webp.aabf3e9f87.webp" width="100%" alt="3D Bespoke Ceramic Lamp Lighting Store：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-bespoke-ceramic-lamp-lighting-store?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Bespoke Ceramic Lamp Lighting Store</a></b><br>
-<sub>Wabi-sabi Three.js 3D sculptural ceramic lamp configurator with real-time Kelvin dimmer glow, kiln glazes & brass hardware.</sub><br>
-<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-bespoke-ceramic-lamp-lighting-store?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-bespoke-ceramic-lamp-lighting-store/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/interactive-16x9-seed-pitch-deck/90853a93-376e-4ba2-81f4-93c31f1be0c5/webp.b42c417969.webp" width="100%" alt="Interactive 16x9 Seed Pitch Deck：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Interactive 16x9 Seed Pitch Deck</a></b><br>
+<sub>Swiss frosted-daylight 12-slide 16:9 startup fundraising deck with live ARR runway slider, architecture map, and PDF print mode.</sub><br>
+<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/interactive-16x9-seed-pitch-deck?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/interactive-16x9-seed-pitch-deck/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/interactive-3d-globe-travel-journal/88f653ff-2923-4a3a-8542-a9bbe3a3d703/webp.be89286092.webp" width="100%" alt="Interactive 3D Globe Travel Journal：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.5、GLM-5.4、DeepSeek V4.1 Flash、Gemini 4 Neon、MiniMax M4、Kimi K3.1 Pro、GPT-6.2 Sol、Claude Sonnet 5.5 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Interactive 3D Globe Travel Journal</a></b><br>
-<sub>A travel writer's journal where routes arc across a dotted 3D globe as readers scroll from stop to stop.</sub><br>
-<sub>Claude Opus 5.5 · GLM-5.4 · DeepSeek V4.1 Flash · Gemini 4 Neon · MiniMax M4 · Kimi K3.1 Pro · GPT-6.2 Sol · Claude Sonnet 5.5 · <a href="https://vibefather.ai/templates/interactive-3d-globe-travel-journal?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/interactive-3d-globe-travel-journal/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/y2k-chrome-fashion-drop-page/c2380ec9-9c0a-4c6f-80da-eb30533bc8fd/webp.0caa7aa19f.webp" width="100%" alt="Y2K Chrome Fashion Drop Page：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.5、Claude Sonnet 5.5、Gemini 4 Carbon 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Y2K Chrome Fashion Drop Page</a></b><br>
+<sub>A limited clothing drop page with a liquid-metal 3D wordmark, live countdown and sticker-slapped products.</sub><br>
+<sub>Claude Opus 5.5 · Claude Sonnet 5.5 · Gemini 4 Carbon · <a href="https://vibefather.ai/templates/y2k-chrome-fashion-drop-page?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/y2k-chrome-fashion-drop-page/prompt.zh-CN.md">提示词</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vibefather.ai/templates/3d-rotating-glass-badge-loop-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/3d-rotating-glass-badge-loop-fx/abc1d871-8bca-4947-b82b-354b9752c16a/webp.caf73a714f.webp" width="100%" alt="3D Rotating Glass Badge Loop FX：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
-<b><a href="https://vibefather.ai/templates/3d-rotating-glass-badge-loop-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">3D Rotating Glass Badge Loop FX</a></b><br>
-<sub>60fps deterministic 3D refractive crystal award emblem loop with prismatic caustics, orbiting glints, WebM & 2x PNG.</sub><br>
-<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/3d-rotating-glass-badge-loop-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/3d-rotating-glass-badge-loop-fx/prompt.zh-CN.md">提示词</a></sub>
+<a href="https://vibefather.ai/templates/liquid-glass-morph-logo-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery"><img src="https://media.vibefather.ai/t/liquid-glass-morph-logo-reveal-fx/f1afd0b2-e161-4348-8c56-237c28a73500/webp.95860bf3ff.webp" width="100%" alt="Liquid Glass Morph Logo Reveal FX：vibe coding 网站模板，在线 Demo 由 Claude Opus 5.6 生成"></a><br>
+<b><a href="https://vibefather.ai/templates/liquid-glass-morph-logo-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">Liquid Glass Morph Logo Reveal FX</a></b><br>
+<sub>60fps deterministic liquid-glass droplet logo reveal sting: mercury-glass orbs morphing into a refractive emblem & WebM.</sub><br>
+<sub>Claude Opus 5.6 · <a href="https://vibefather.ai/templates/liquid-glass-morph-logo-reveal-fx?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=gallery">在线 Demo</a> · <a href="https://github.com/liyupi/awesome-vibe-coding-websites/blob/main/templates/liquid-glass-morph-logo-reveal-fx/prompt.zh-CN.md">提示词</a></sub>
 </td>
 </tr>
 </table>
@@ -261,7 +261,7 @@ npx vibefather add interactive-science-explainer
 很多模板有两个以上模型用完全相同的提示词做出的 Demo，可以并排比较 Claude、GPT、Gemini、Grok、Kimi、GLM、MiniMax、DeepSeek 在真实前端任务上的表现。同一个模板一凑齐两个模型的案例，对比页就会自动生成。
 
 <!-- MODELS:START -->
-**最新上线模型：** [Claude Opus 5.6](https://vibefather.ai/zh/models/claude-opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>164</sub> · [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>215</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [全部 17 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
+**最新上线模型：** [Claude Opus 5.6](https://vibefather.ai/zh/models/claude-opus-5-6?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>185</sub> · [GPT-6.3 Astra](https://vibefather.ai/zh/models/gpt-6-3-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>215</sub> · [MiniMax M4](https://vibefather.ai/zh/models/minimax-m4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>183</sub> · [GLM-5.4](https://vibefather.ai/zh/models/glm-5-4?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>145</sub> · [GPT-6.2 Sol](https://vibefather.ai/zh/models/gpt-6-2-sol?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>121</sub> · [GPT-6.2 Astra](https://vibefather.ai/zh/models/gpt-6-2-astra?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>7</sub> · [Gemini 4 Carbon](https://vibefather.ai/zh/models/gemini-4-carbon?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>17</sub> · [Claude Fable 5.2](https://vibefather.ai/zh/models/claude-fable-5-2?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models) <sub>44</sub> · [全部 17 个模型 →](https://vibefather.ai/zh/models?utm_source=github&utm_medium=readme&utm_campaign=vibefather&utm_content=models)
 <!-- MODELS:END -->
 
 <p align="center">
